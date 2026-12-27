@@ -18,7 +18,17 @@ via: [
 ["¿Pueden circular bicicletas por el arcén de una autovía?","Sí, los mayores de 14 años, salvo que una señal lo prohíba","No, nunca","Sí, de cualquier edad","En autopista está prohibido. Por el arcén de la autovía pueden ir ciclistas mayores de 14 años si no está prohibido con señal.","RGC art. 38"],
 ["¿Pueden circular ciclomotores por una autopista?","No","Sí, por el arcén","Sí, si alcanzan 45 km/h","Autopistas y autovías están prohibidas para ciclomotores, vehículos de tracción animal y vehículos de movilidad personal.","RGC art. 38"],
 ["¿Qué es una travesía?","Un tramo de carretera que pasa por un poblado","Un cruce entre dos carreteras","Una calle peatonal","Es carretera, pero discurre por poblado. Su límite genérico es de 50 km/h.","Ley de Tráfico, anexo I"],
-["Te acercas a un cambio de rasante sin visibilidad y no hay línea pintada. ¿Qué haces?","Dejar libre la mitad izquierda de la calzada","Ocupar el centro para ver mejor","Tocar el claxon y seguir por el centro","Aunque no haya marcas, en curvas y rasantes con poca visibilidad hay que dejar libre la mitad del sentido contrario.","RGC art. 29"]
+["Te acercas a un cambio de rasante sin visibilidad y no hay línea pintada. ¿Qué haces?","Dejar libre la mitad izquierda de la calzada","Ocupar el centro para ver mejor","Tocar el claxon y seguir por el centro","Aunque no haya marcas, en curvas y rasantes con poca visibilidad hay que dejar libre la mitad del sentido contrario.","RGC art. 29"],
+["¿Qué es el arcén?","La franja junto a la calzada, no pensada para el uso normal de los coches","Un carril para los vehículos lentos y para adelantar por la derecha","La zona de la calle reservada para que caminen los peatones","El arcén no es un carril. El coche solo lo usa en una emergencia.","RGC art. 30"],
+["Carretera de doble sentido con tres carriles de líneas discontinuas. ¿Puedes ir por el de más a la izquierda?","No, en ningún caso","Sí, para adelantar","Sí, si no viene nadie","Ese carril es de los que vienen de frente. Para adelantar está el central.","RGC art. 30"],
+["Una autovía de tres carriles tiene nieve. ¿Por dónde puedes ir?","Por el derecho o, como mucho, el que está a su lado","Por cualquiera, siempre que vayas despacio","Por el izquierdo, que suele estar más limpio","Hay que dejar libre la izquierda para quitanieves y emergencias.","RGC art. 32 (desde 1/10/2026)"],
+["¿Cuándo hay que abrir el carril de emergencia en una autovía?","Al ir a paso de peatón o quedar parados","Solo cuando se oye una sirena","Solo si un agente lo ordena","Se abre en cuanto hay retención, antes de que llegue la ambulancia.","RGC art. 32 (desde 1/10/2026)"],
+["¿Para quién es el carril de emergencia que se abre en un atasco?","Para los vehículos prioritarios","Para quien tenga mucha prisa","Para los coches averiados","Es el paso de ambulancias, bomberos y policía.","RGC art. 32 (desde 1/10/2026)"],
+["Conduces solo un turismo que lleva la señal V-15 de movilidad reducida. ¿Puedes usar el carril VAO?","Sí, aunque vayas solo","No, hacen falta dos personas","Solo por la noche","La señal V-15 o la tarjeta de movilidad reducida permiten usarlo sin acompañantes.","RGC art. 35"],
+["¿Cómo se rodea una glorieta?","Dejando el centro a tu izquierda","Dejando el centro a tu derecha","Por el lado que esté más libre","En España siempre se rodea hacia la derecha.","RGC art. 43"],
+["Hay una isleta en medio de una calle de doble sentido. ¿Por qué lado pasas?","Por la derecha de la isleta","Por la izquierda de la isleta","Por cualquiera de los dos","Se deja a la izquierda, salvo en vías de sentido único.","RGC art. 43"],
+["¿Pueden circular patinetes eléctricos por una autovía?","No","Sí, por el arcén","Sí, con casco y luces","Solo van por las vías urbanas que permita el ayuntamiento.","RGC art. 38 y 155"],
+["Circular en sentido contrario por una autovía es una infracción…","Muy grave","Grave","Leve","Es de las más peligrosas: 500 euros, 6 puntos y puede ser delito.","RGC art. 43 y Ley de Tráfico, anexo II"]
 ],
 senales: [
 ["Un agente te da paso, pero el semáforo está en rojo. ¿A quién obedeces?","Al agente","Al semáforo","A la señal vertical","El orden es: agentes, señalización circunstancial y balizas, semáforos, señales verticales y marcas viales.","RGC art. 133"],
@@ -44,7 +54,25 @@ senales: [
 ["Dentro de esta zona, ¿cuál es la velocidad máxima?","20 km/h","10 km/h","30 km/h","En la zona de coexistencia el máximo es 20 km/h y los peatones tienen prioridad.","RGC, señal S-47","S-47"],
 ["Dentro de esta zona, ¿cuál es la velocidad máxima?","10 km/h","20 km/h","30 km/h","En la zona de estancia y juego el máximo es 10 km/h. Los niños pueden jugar en ella.","RGC, señal S-28","S-28"],
 ["Con esta señal puesta, ¿puedes parar un minuto para que baje un pasajero?","Sí, porque solo prohíbe estacionar","No, prohíbe parar y estacionar","Sí, pero solo en domingo","Un solo trazo rojo prohíbe estacionar. El aspa, con dos trazos, prohíbe también parar.","RGC, señal R-308","R-308"],
-["Esta señal de velocidad está en el mismo poste que una de curva peligrosa. ¿Hasta dónde obliga?","Hasta que termine la curva peligrosa","Hasta el próximo pueblo","Durante 1 kilómetro","Si va junto a una señal de peligro, el límite acaba cuando acaba el peligro.","RGC, señal R-301","R-301"]
+["Esta señal de velocidad está en el mismo poste que una de curva peligrosa. ¿Hasta dónde obliga?","Hasta que termine la curva peligrosa","Hasta el próximo pueblo","Durante 1 kilómetro","Si va junto a una señal de peligro, el límite acaba cuando acaba el peligro.","RGC, señal R-301","R-301"],
+["¿Dónde te detienes ante un STOP?","En la línea de detención o, si no hay, justo antes del cruce","Dentro del cruce, donde mejor se vea","A unos diez metros antes de la señal","Si desde ahí no ves bien, avanza un poco y vuelve a pararte.","RGC anexo I","R-2"],
+["En un paso a nivel se encienden dos luces rojas que parpadean. ¿Qué haces?","Detenerte","Pasar rápido antes del tren","Reducir y pasar con cuidado","Las luces rojas intermitentes prohíben el paso igual que una fija.","RGC anexo I"],
+["El semáforo de peatones pasa a verde intermitente. ¿Qué indica?","Que se acaba el tiempo para cruzar","Que hay que cruzar corriendo","Que los coches ya pueden pasar","Avisa de que la luz roja está a punto de encenderse.","RGC anexo I"],
+["Una línea amarilla en zigzag junto al borde de la calle indica que…","No puedes estacionar ahí","Es un carril para bicicletas","Puedes estacionar una hora","Se usa, por ejemplo, en las paradas de autobús.","RGC anexo I, marca M-7.9"],
+["La señal fija marca 120 y un panel luminoso marca 80. ¿A cuál haces caso?","Al panel: 80 km/h","A la fija: 120 km/h","A la media: 100 km/h","La señalización circunstancial manda sobre la fija.","RGC anexo I"],
+["Tras esta señal, ¿qué debes esperar?","Coches de frente por tu izquierda","Una calle de sentido único","Un carril solo para adelantar","Acaba la separación y pasas a una vía de doble sentido.","Señal P-25","P-25"],
+["Con esta señal, ¿qué puede pasar al adelantar a un camión?","Que una racha mueva tu coche","Que el asfalto resbale por hielo","Que caigan piedras del talud","Al salir de la protección del camión, el viento empuja de golpe. Sujeta firme el volante.","Señal P-29","P-29"],
+["Ves esta señal al anochecer en una carretera de monte. ¿Qué haces?","Reducir y vigilar los lados","Poner las largas y acelerar","Tocar el claxon sin parar","Al anochecer y al amanecer hay más animales cruzando.","Señal P-24","P-24"],
+["Hay esta señal. ¿Qué conviene hacer?","Reducir y separarte del de delante","Acelerar para pasar cuanto antes","Pegarte al coche de delante","Las piedrecillas saltan, rompen lunas y quitan agarre.","Señal P-28","P-28"],
+["Una calle tiene esta señal. ¿Puedes entrar con el coche?","No, ningún vehículo puede entrar","Sí, si es solo para aparcar","Sí, si vas a menos de 20 km/h","Suele estar al final de las calles de sentido único.","Señal R-101","R-101"],
+["Esta señal prohíbe circular…","A todos los vehículos en los dos sentidos","A todos, pero solo en este sentido","Solo a los camiones y autobuses","La que prohíbe solo la entrada es la roja con barra blanca.","Señal R-100","R-100"],
+["¿Qué debes tener en cuenta al leer esta señal si llevas algo en la baca?","La altura del coche con la carga","Solo la altura del coche vacío","El peso total de la carga","El límite se refiere a la altura máxima, incluida la carga.","Señal R-205","R-205"],
+["En el próximo cruce tienes esta señal. ¿Qué puedes hacer?","Seguir recto o ir a la izquierda","Girar solo a la derecha","Girar a la derecha si no viene nadie","Solo prohíbe girar a la derecha.","Señal R-302","R-302"],
+["Con esta señal, ¿puedes girar a la izquierda para entrar en otra calle?","Sí, solo prohíbe cambiar de sentido","No, prohíbe cualquier giro a la izquierda","Solo si no hay peatones cerca","Ojo: la señal que prohíbe girar a la izquierda sí prohíbe también cambiar de sentido.","Señal R-304","R-304"],
+["¿Te afecta esta señal si conduces un turismo?","No, es para los camiones","Sí, a todos los vehículos","Solo si llevas pasajeros","Prohíbe adelantar a los camiones de más de 3.500 kg.","Señal R-306","R-306"],
+["¿Puedes meterte con el coche en una vía con esta señal?","No, es solo para ciclos","Sí, si no viene ninguna bici","Sí, para parar un momento","Es una vía reservada: los demás no pueden usarla.","Señal R-407a","R-407a"],
+["Llegas a un cruce con esta señal. ¿Quién pasa primero?","Quien venga por tu derecha","Tú, vengas de donde vengas","El que llegue más deprisa","Avisa de un cruce donde se aplica la prioridad de la derecha.","Señal P-2","P-2"],
+["¿Qué cambia después de esta señal?","Que pierdes la prioridad en los cruces","Que termina la zona de obras","Que empieza una autovía","A partir de ahí, atento a las señales de cada cruce.","Señal R-4","R-4"]
 ],
 velocidad: [
 ["¿Cuál es la velocidad máxima de un turismo en autopista y autovía?","120 km/h","130 km/h","110 km/h","120 km/h para turismos, motos, autocaravanas de hasta 3.500 kg y pick-up.","RGC art. 48"],
@@ -64,7 +92,19 @@ velocidad: [
 ["¿Qué es la distancia de detención?","La de reacción más la de frenado","Solo la que recorres pisando el freno","La que dejas con el coche de delante","Reacción es lo que avanzas hasta pisar el freno; frenado, desde ahí hasta parar. La suma es la detención.","Seguridad vial"],
 ["¿Qué distancia debes dejar con el vehículo de delante?","La que te permita parar sin chocar si frena de golpe","Siempre 50 metros","La longitud de tu coche","Depende de la velocidad, la adherencia y los frenos. Una ayuda práctica es dejar al menos dos segundos.","RGC art. 54"],
 ["Con el suelo mojado, ¿qué pasa con la distancia de frenado?","Aumenta mucho","Disminuye","No cambia si los neumáticos son nuevos","El agua reduce la adherencia. Hay que ir más despacio y separarse más.","Seguridad vial"],
-["Llegas a un cruce sin prioridad y casi no ves la otra vía. ¿Qué haces?","Reducir y, si hace falta, detenerte","Mantener la velocidad y tocar el claxon","Acelerar para pasar cuanto antes","Hay que moderar la velocidad en intersecciones y lugares de visibilidad reducida.","RGC art. 46"]
+["Llegas a un cruce sin prioridad y casi no ves la otra vía. ¿Qué haces?","Reducir y, si hace falta, detenerte","Mantener la velocidad y tocar el claxon","Acelerar para pasar cuanto antes","Hay que moderar la velocidad en intersecciones y lugares de visibilidad reducida.","RGC art. 46"],
+["Turismo con remolque en carretera convencional. ¿Velocidad máxima?","80 km/h","90 km/h","70 km/h","Con remolque: 90 en autovía y 80 en convencional.","RGC art. 48"],
+["Vas a 90 km/h. ¿Cuántos metros recorres en un segundo?","25 metros","9 metros","50 metros","Si miras el móvil 2 segundos, haces 50 metros a ciegas.","Cálculo: 90 km/h = 25 m/s"],
+["¿Qué alarga la distancia de reacción?","El cansancio","Los neumáticos gastados","El asfalto mojado","La reacción depende de quien conduce. El suelo y las ruedas afectan a la frenada.","Contenido de seguridad vial"],
+["¿Qué alarga la distancia de frenado?","Los neumáticos gastados","Mirar el móvil","Tener sueño","El móvil y el sueño retrasan la reacción. La frenada depende del coche, el suelo y la velocidad.","Contenido de seguridad vial"],
+["En un túnel, si no vas a adelantar, ¿qué distancia dejas?","100 metros o 4 segundos","50 metros o 2 segundos","20 metros o 1 segundo","En túneles la distancia mínima está fijada para los turismos.","RGC art. 95"],
+["Vas a reducir mucho la velocidad sin que haya un peligro inmediato. ¿Qué haces antes?","Ver que no molestas y avisar a los de detrás","Frenar a fondo cuanto antes","Poner punto muerto","Salvo peligro inmediato, hay que avisar y no arriesgar a los demás.","RGC art. 53"],
+["En carretera de un carril por sentido vas detrás de otro y no piensas adelantarlo. ¿Qué espacio dejas?","El que permita a otro adelantarte y meterse","El justo para que no quepa nadie más","Siempre tres metros","Así quien te adelante puede volver a su carril con seguridad.","RGC art. 54"],
+["Pasas junto a un colegio a la hora de salida. ¿Qué haces?","Ir despacio y listo para parar","Mantener la marcha y tocar el claxon","Acelerar para dejar libre la calle","Los niños pueden aparecer de golpe.","RGC art. 46"],
+["Hay un charco grande y peatones en la acera. ¿Qué haces?","Reducir para no salpicarles","Pasar rápido para no quedarte","Tocar el claxon para que se aparten","Es obligatorio moderar la velocidad si puedes salpicar a otros.","RGC art. 46"],
+["¿Es obligatoria la velocidad de esta señal?","No, es un consejo","Sí, es la máxima","Sí, es la mínima","Es la velocidad aconsejada en buenas condiciones. Con mal tiempo, ve más despacio.","Señal S-7","S-7"],
+["¿Qué te obliga a hacer esta señal?","No ir por debajo de esa velocidad","No pasar de esa velocidad","Ir exactamente a esa velocidad","El círculo azul obliga: es la velocidad mínima.","Señal R-411","R-411"],
+["Vas a 100 km/h y otro coche a 50. Si frenáis a la vez, tu frenada es…","Unas cuatro veces más larga","El doble de larga","Igual de larga","Al doblar la velocidad, la frenada se multiplica por cuatro.","Contenido de seguridad vial"]
 ],
 prioridad: [
 ["Llegas a un cruce sin señales y viene un coche por tu derecha. ¿Quién pasa primero?","El que viene por la derecha","Tú","El que llegue antes","Sin señales, se cede el paso a quien se acerca por la derecha.","RGC art. 57"],
@@ -81,7 +121,15 @@ prioridad: [
 ["Vas por una vía con esta señal. ¿Qué significa?","Que tienes prioridad en los cruces","Que debes ceder el paso","Que acaba tu prioridad","Es calzada con prioridad, hasta que veas la misma señal tachada.","RGC, señal R-3","R-3"],
 ["Te incorporas a una autovía. ¿Quién tiene la prioridad?","Los que ya circulan por la autovía","Tú, si usas el carril de aceleración","El que vaya más rápido","Quien se incorpora cede el paso siempre.","RGC art. 57 y 72"],
 ["Un policía detrás de ti enciende una luz roja destellante hacia delante. ¿Qué te indica?","Que te detengas en el lado derecho, delante de él","Que le dejes adelantar","Que te pares detrás de su vehículo","Paras a la derecha, en un lugar sin riesgo, y te quedas dentro del coche siguiendo sus instrucciones.","RGC art. 69"],
-["Te acercas a un paso estrecho y ves esta señal. Viene un coche de frente. ¿Qué haces?","Esperar a que pase","Pasar tú primero","Pasar los dos a la vez despacio","El sentido contrario tiene la prioridad.","RGC, señal R-5","R-5"]
+["Te acercas a un paso estrecho y ves esta señal. Viene un coche de frente. ¿Qué haces?","Esperar a que pase","Pasar tú primero","Pasar los dos a la vez despacio","El sentido contrario tiene la prioridad.","RGC, señal R-5","R-5"],
+["La barrera del paso a nivel empieza a bajar. ¿Qué haces?","Detenerte y esperar","Pasar antes de que baje","Rodearla si no ves el tren","Con la barrera en movimiento ya hay que pararse.","RGC art. 95"],
+["Al otro lado del paso a nivel hay cola y no cabes. ¿Qué haces?","Esperar antes de las vías","Avanzar y parar sobre las vías","Cruzar y ponerte en doble fila","Nunca entres si puedes quedarte parado dentro.","RGC art. 95"],
+["Te has quedado parado dentro de un cruce y tu semáforo se pone en rojo. ¿Qué haces?","Salir en cuanto puedas sin estorbar","Quedarte hasta que vuelva el verde","Dar marcha atrás hasta la línea","Hay que despejar el cruce sin esperar a tu luz.","RGC art. 59"],
+["Giras a la derecha y hay un ciclista junto a ti que sigue recto. ¿Quién pasa primero?","El ciclista","Tú, que vas delante","El vehículo más grande","Quien gira con el coche cede ante el ciclista que está cerca.","RGC art. 64"],
+["Vas a girar a la izquierda y viene un coche de frente que sigue recto. ¿Quién pasa?","El que viene de frente","Tú, si pones el intermitente","El que haya llegado antes","Para girar a la izquierda tienes que cruzar su carril.","RGC art. 74"],
+["Un grupo de escolares en fila cruza la calle con su profesora. ¿Qué haces?","Esperar a que pasen todos","Pasar por un hueco de la fila","Avisar con el claxon y pasar","Las filas escolares tienen prioridad.","RGC art. 65"],
+["Un rebaño cruza por una cañada señalizada. ¿Quién tiene prioridad?","El rebaño","Los coches","Quien llegue primero","Fuera de las cañadas señalizadas, normalmente la tienen los vehículos.","RGC art. 66","P-23"],
+["Un ciclista va por un carril bici que cruza tu calle por un paso señalizado. ¿Quién pasa?","El ciclista","Tú, porque vas en coche","Quien vaya más deprisa","El ciclista tiene prioridad en el carril bici y en los pasos para ciclistas.","RGC art. 64"]
 ],
 vulnerables: [
 ["Una persona va a cruzar por un paso de peatones sin semáforo. ¿Qué haces?","Dejarla pasar, deteniéndote si hace falta","Pasar antes si vas rápido","Tocar el claxon para que espere","En los pasos señalizados los peatones tienen prioridad.","RGC art. 65"],
@@ -100,7 +148,18 @@ vulnerables: [
 ["Un autobús urbano pone el intermitente para salir de su parada señalizada. ¿Qué haces?","Facilitarle la salida, deteniéndote si es preciso","Adelantarlo rápido","Nada, debe esperar él","En poblado hay que ayudar a que el autobús salga de la parada.","RGC art. 73"],
 ["Hay un autobús escolar parado. ¿Qué precaución tomas?","Moderar la velocidad: puede salir un niño","Ninguna si no hay paso de peatones","Adelantar pegado al autobús","Hay que ir despacio y listo para detenerse cerca de autobuses parados, sobre todo escolares.","RGC art. 46"],
 ["Vas a abrir la puerta del coche aparcado. ¿Qué es lo primero?","Comprobar que no vienen bicicletas ni otros usuarios","Abrir un poco y esperar","Poner el intermitente","Truco: abre con la mano más lejana a la puerta. Te obliga a girarte y mirar atrás.","RGC art. 114"],
-["De noche ves a un peatón en el arcén de una carretera. ¿Qué debería llevar?","Un elemento luminoso o reflectante visible a 150 m","Nada, no es obligatorio","Un casco","De noche o con poca visibilidad, en vía interurbana, es obligatorio para el peatón.","RGC art. 123"]
+["De noche ves a un peatón en el arcén de una carretera. ¿Qué debería llevar?","Un elemento luminoso o reflectante visible a 150 m","Nada, no es obligatorio","Un casco","De noche o con poca visibilidad, en vía interurbana, es obligatorio para el peatón.","RGC art. 123"],
+["¿Es obligatorio el casco en bicicleta por carretera?","Sí, para todas las edades","No, solo se aconseja","Solo para menores de 16 años","En ciudad es obligatorio hasta los 16 años. En carretera, para todos.","RGC art. 118"],
+["Un chico de 14 años va en bici por ciudad. ¿Necesita casco?","Sí, es obligatorio","No, en ciudad nunca","Solo por la noche","Los menores de 16 años lo llevan en todas las vías.","RGC art. 118"],
+["Una persona cruza por donde no hay paso de peatones. ¿Qué haces?","Reducir y dejar que termine","Seguir igual, porque no debe cruzar","Acelerar para pasar antes","Que se equivoque no te libra de evitar el atropello.","RGC art. 46"],
+["Una persona con bastón blanco espera junto a un paso de peatones. ¿Qué haces?","Parar y darle el tiempo que necesite","Tocar el claxon para que pase","Pasar despacio por delante","El claxon puede asustarla o confundirla.","RGC art. 46 y 65"],
+["Un ciclista extiende el brazo izquierdo en horizontal. ¿Qué indica?","Que va hacia la izquierda","Que puedes adelantarlo","Que va a parar","El brazo horizontal indica el lado hacia el que se mueve.","RGC art. 109"],
+["Rueda una pelota hasta la calzada. ¿Qué piensas?","Que puede salir un niño detrás","Que hay que esquivarla sin frenar","Que ya no hay peligro","Frena con tiempo: detrás de una pelota suele venir un niño.","RGC art. 46"],
+["Vas junto a un camión y no ves sus espejos. ¿Qué significa?","Que su conductor no te ve","Que puedes cambiar de carril","Que va a dejarte pasar","Estás en su ángulo muerto. No te quedes ahí.","Contenido de seguridad vial"],
+["¿Puede un peatón cruzar una glorieta por el centro?","No, debe rodearla","Sí, si no vienen coches","Sí, si va en grupo","Solo cruza por los pasos habilitados.","RGC art. 124"],
+["Un grupo de senderistas con guía camina por una carretera sin arcén. ¿Por qué lado va?","Por la derecha","Por la izquierda","Por los dos lados","Un peatón solo va por la izquierda. Un grupo con guía, por la derecha.","RGC art. 122"],
+["De día, ¿debe llevar luces encendidas un patinete eléctrico?","Sí, siempre","No, solo de noche","Solo si llueve","Los VMP llevan el alumbrado encendido en todo momento.","RGC art. 155 (desde 1/10/2026)"],
+["Ves esta señal. ¿Qué suele haber cerca?","Un colegio o una zona de juegos","Un paso de cebra elevado","Una calle peatonal","Reduce: puede aparecer un niño sin mirar.","Señal P-21a","P-21a"]
 ],
 maniobras: [
 ["Te incorporas a una autopista. ¿Para qué sirve el carril de aceleración?","Para alcanzar la velocidad adecuada antes de entrar","Para detenerte siempre al final","Para adelantar por la derecha","Primero compruebas que puedes entrar; después aceleras y te incorporas cediendo el paso.","RGC art. 72"],
@@ -116,7 +175,17 @@ maniobras: [
 ["¿Cuál es el orden correcto antes de una maniobra?","Mirar, señalizar y maniobrar","Señalizar, maniobrar y mirar","Maniobrar y luego señalizar","Observa por los espejos y el ángulo muerto, avisa con tiempo y, si es seguro, maniobra.","RGC art. 74 y 109"],
 ["¿Qué es el ángulo muerto?","La zona que no ves por los espejos","La zona que iluminan los faros","El espacio que ocupa el coche al girar","Por eso hay que girar un poco la cabeza antes de cambiar de carril.","Seguridad vial"],
 ["Sales de un garaje a la calle. ¿A quién cedes el paso?","A todos los vehículos y peatones","Solo a los que vienen por la derecha","A nadie si pones el intermitente","Quien sale de una propiedad cede el paso a los que circulan por la vía, y también a los peatones de la acera.","RGC art. 65 y 72"],
-["¿Cuándo debes quitar el intermitente tras un cambio de carril?","En cuanto el coche tome su nueva trayectoria","Unos 200 metros después","Antes de empezar la maniobra","Lo que se avisa es el desplazamiento lateral. Al terminarlo, se apaga.","RGC art. 109"]
+["¿Cuándo debes quitar el intermitente tras un cambio de carril?","En cuanto el coche tome su nueva trayectoria","Unos 200 metros después","Antes de empezar la maniobra","Lo que se avisa es el desplazamiento lateral. Al terminarlo, se apaga.","RGC art. 109"],
+["Vas a salir de una glorieta. ¿Qué intermitente pones?","El derecho","El izquierdo","Ninguno","Avisa a quien espera para entrar y al que va detrás.","RGC art. 109"],
+["Quieres entrar en la autovía y no hay hueco. ¿Qué haces?","Esperar, incluso parado, hasta poder entrar","Entrar igualmente: te harán sitio","Seguir por el arcén hasta que haya hueco","No tienes prioridad. Entra solo cuando sea seguro.","RGC art. 72"],
+["Vas por la autovía y otro coche quiere incorporarse. ¿Qué haces?","Facilitarle la entrada si puedes","Acelerar para que no se meta","Parar en tu carril","Tienes prioridad, pero hay que ayudar en lo posible.","RGC art. 73"],
+["Vas a dar marcha atrás y no ves bien. ¿Qué haces?","Bajar a mirar o pedir ayuda a alguien","Hacerlo rápido para acabar antes","Tocar el claxon y retroceder","Se hace despacio y seguro de que no hay nadie.","RGC art. 81"],
+["¿Puedes ir marcha atrás hasta meterte en un cruce?","No","Sí, si es de noche","Sí, si avisas con el claxon","La marcha atrás no puede invadir un cruce ni pasar de 15 metros.","RGC art. 80"],
+["Quieres pasar del carril derecho al tercero. ¿Cómo lo haces?","De uno en uno, mirando cada vez","De una vez, con el intermitente puesto","Frenando hasta casi pararte","Cada cambio de carril es una maniobra nueva.","RGC art. 74"],
+["Sales de un aparcamiento en batería marcha atrás. ¿Quién tiene prioridad?","Los que circulan por la calle","Tú, porque ya has empezado","El que tenga el coche más grande","Quien se incorpora cede el paso.","RGC art. 72"],
+["Giras a la izquierda en un cruce normal, sin señales especiales. ¿Dónde queda el centro del cruce?","A tu izquierda","A tu derecha","Justo debajo del coche","Se gira dejando el centro a la izquierda, salvo que esté señalizado de otra forma.","RGC art. 75"],
+["Has puesto el intermitente. ¿Ya puedes cambiar de carril?","No, solo si además es seguro","Sí, los demás deben apartarse","Sí, tras contar hasta tres","El intermitente avisa, pero no da prioridad.","RGC art. 109"],
+["¿Puedes dar marcha atrás en una autovía si te has saltado la salida?","No, está prohibido","Sí, por el arcén","Sí, si son menos de 15 metros","Está prohibido siempre y cuesta 4 puntos.","RGC art. 80 y Ley de Tráfico, anexo II"]
 ],
 adelantar: [
 ["Como norma general, ¿por qué lado se adelanta?","Por la izquierda","Por la derecha","Por el lado más libre","La izquierda es la regla. La derecha es la excepción.","RGC art. 82"],
@@ -133,7 +202,17 @@ adelantar: [
 ["Hay un coche averiado ocupando tu carril y la línea es continua. ¿Puedes rebasarlo?","Sí, comprobando antes que no hay peligro","No, hay que esperar a la grúa","Sí, sin tener que mirar","Se puede rebasar un vehículo inmovilizado aunque esté prohibido adelantar, si no es por el tráfico.","RGC art. 88"],
 ["Al rebasar un coche averiado que ocupa tu carril, ¿qué debes hacer?","Dejar 1,5 m y bajar 20 km/h respecto al límite","Dejar 0,5 m y mantener la velocidad","Pasar a la velocidad máxima para no estorbar","Es una norma nueva: 1,5 metros de separación y al menos 20 km/h menos que el límite de la vía.","RGC art. 88 (desde 1/10/2026)"],
 ["Hay línea continua y delante va un ciclista muy despacio. ¿Puedes adelantarlo?","Sí, si se hace sin riesgo","No, en ningún caso","Solo si él te hace una señal","A bicicletas, ciclomotores, VMP, peatones o animales se les puede adelantar aunque haya línea continua, si no hay peligro para nadie.","RGC art. 88"],
-["Esta señal prohíbe adelantar. ¿Cuándo termina la prohibición?","Con la señal de fin de prohibición","Tras el primer adelantamiento","A los 500 metros","Sigue hasta la señal de fin de adelantamiento prohibido o de fin de prohibiciones.","RGC, señal R-305","R-305"]
+["Esta señal prohíbe adelantar. ¿Cuándo termina la prohibición?","Con la señal de fin de prohibición","Tras el primer adelantamiento","A los 500 metros","Sigue hasta la señal de fin de adelantamiento prohibido o de fin de prohibiciones.","RGC, señal R-305","R-305"],
+["¿Qué compruebas antes de adelantar?","Delante, detrás y que tendrás hueco para volver","Solo que no viene nadie de frente","Solo que el de delante va despacio","También que nadie te adelanta a ti y que el de delante no va a adelantar.","RGC art. 84"],
+["Vas a adelantar a varios coches seguidos en una autovía. ¿Puedes seguir en el carril izquierdo?","Sí, si no molestas a quien viene más rápido","No, hay que volver tras cada coche","Sí, todo el tiempo que quieras","Cuando no haya nadie más que adelantar, vuelve a la derecha.","RGC art. 83"],
+["Tráfico muy denso en autovía: tu carril derecho avanza más que el izquierdo. ¿Estás adelantando mal?","No, en ese caso no se considera adelantar","Sí, tienes que frenar","Sí, y son 4 puntos","Con todos los carriles llenos, ir más rápido que el de al lado no cuenta como adelantamiento.","RGC art. 83"],
+["Atasco en autovía con todos los carriles llenos. ¿Puedes cambiar de carril para adelantar?","No, solo para girar o salir","Sí, cuantas veces quieras","Sí, pero solo hacia la derecha","Ir cambiando de carril en un atasco está prohibido y provoca alcances.","RGC art. 83"],
+["Vas detrás de un camión que está adelantando y te tapa la vista. ¿Qué haces?","Esperar: no puedes seguirlo","Seguirlo muy pegado","Adelantarlo a él también","Está prohibido adelantar detrás de otro que te impide ver.","RGC art. 87"],
+["¿Puedes adelantar en un paso a nivel?","No, ni cerca de él","Sí, si la barrera está abierta","Sí, si vas despacio","La prohibición incluye las proximidades.","RGC art. 87"],
+["Una señal te da prioridad en el cruce. ¿Puedes adelantar en él?","Sí, es una de las excepciones","No, en los cruces nunca","Solo a los camiones","En los cruces está prohibido, salvo casos como este o las glorietas.","RGC art. 87"],
+["Te van a adelantar. ¿Dónde te colocas?","Más cerca del borde derecho","En el centro del carril","Hacia la izquierda, para que te vean","Le das más espacio y visibilidad.","RGC art. 86"],
+["¿Cuándo vuelves a tu carril tras adelantar?","Cuando no cortes el paso al adelantado","Justo al pasar su parachoques","Cuando te haga ráfagas","Vuelve poco a poco y avisando con el intermitente.","RGC art. 85"],
+["¿Puedes adelantar en una intersección a una moto?","Sí, a los vehículos de dos ruedas","No, en los cruces nunca","Solo si la moto se para","Es una de las excepciones del reglamento. Aun así, con mucho cuidado.","RGC art. 87"]
 ],
 parar: [
 ["¿Qué es una parada?","Inmovilizar el coche menos de 2 minutos sin abandonarlo","Dejar el coche menos de 10 minutos","Detenerse en un semáforo","Menos de dos minutos y sin que el conductor lo abandone. Parar en un semáforo es una detención.","Ley de Tráfico, anexo I"],
@@ -149,7 +228,17 @@ parar: [
 ["¿Puedes parar en el arcén de una autopista para hablar por teléfono?","No, solo en zonas habilitadas","Sí, con las luces de emergencia","Sí, menos de 2 minutos","En autopistas y autovías solo se para en las zonas habilitadas.","RGC art. 94"],
 ["Con esta señal, ¿qué está prohibido?","Parar y estacionar","Solo estacionar","Solo parar","El aspa roja sobre azul prohíbe las dos cosas, en el lado donde está la señal.","RGC, señal R-307","R-307"],
 ["¿Hasta dónde llega la prohibición de esta señal si no indica otra cosa?","Hasta la siguiente intersección","Hasta 100 metros después","Hasta el final de la ciudad","Empieza en la vertical de la señal y acaba en la intersección más próxima.","RGC, señal R-308","R-308"],
-["¿Puedes estacionar en una zona de carga y descarga dentro de su horario?","No","Sí, 15 minutos","Sí, con luces de emergencia","Durante su horario está reservada para esas operaciones.","RGC art. 91 y 94"]
+["¿Puedes estacionar en una zona de carga y descarga dentro de su horario?","No","Sí, 15 minutos","Sí, con luces de emergencia","Durante su horario está reservada para esas operaciones.","RGC art. 91 y 94"],
+["Te quedas al volante esperando 5 minutos en la calle. ¿Qué estás haciendo?","Estacionar","Parar","Detenerte","La parada dura menos de 2 minutos. Más tiempo ya es estacionamiento.","Ley de Tráfico, anexo I"],
+["¿Puedes parar un minuto en un carril bici?","No","Sí, con las luces de emergencia","Sí, si no viene nadie","Ni parar ni estacionar.","RGC art. 94"],
+["¿Puedes parar un momento en una plaza para personas con discapacidad sin tener la tarjeta?","No, ni un momento","Sí, menos de 2 minutos","Sí, si no hay otro sitio","En esas zonas está prohibido hasta parar.","RGC art. 94"],
+["Tu coche taparía una señal a los demás. ¿Puedes estacionar ahí?","No","Sí, si solo la tapa en parte","Sí, de día","Está prohibido parar donde se impide ver la señalización.","RGC art. 94"],
+["¿Cómo se coloca el coche al aparcar, por norma general?","Paralelo al borde","Perpendicular al borde","En diagonal","Se permite de otra forma si la vía está preparada para ello.","RGC art. 92"],
+["En zona azul, dentro del horario, ¿puedes aparcar sin tique?","No, está prohibido","Sí, los primeros 30 minutos","Sí, si te quedas cerca","Tampoco puedes pasarte del tiempo pagado.","RGC art. 94"],
+["Vas a dejar el coche y alejarte. ¿Qué haces?","Apagar el motor, poner el freno y cerrarlo","Dejarlo en punto muerto con el motor en marcha","Dejar puestas las luces de emergencia","Hay que evitar que se mueva solo o que lo usen sin permiso.","RGC art. 92"],
+["Aparcas en doble fila con las luces de emergencia. ¿Es correcto?","No, sigue estando prohibido","Sí, durante 10 minutos","Sí, si dejas una nota","Las luces de emergencia no dan permiso para estacionar.","RGC art. 91"],
+["¿Puedes parar en un túnel para mirar el móvil?","No","Sí, junto a la pared","Sí, con las luces puestas","En los túneles está prohibido parar y estacionar.","RGC art. 94"],
+["¿Por qué lado conviene que bajen los pasajeros?","Por el más cercano al borde","Por el del tráfico","Por el que esté más a mano","Y solo con el coche totalmente parado.","RGC art. 114"]
 ],
 luces: [
 ["Es de noche y vas por una calle bien iluminada. ¿Qué luz llevas?","Cruce y posición","Solo posición","Carretera","En vías iluminadas, y en poblado aunque no lo estén, se lleva la de cruce junto a la de posición.","RGC art. 101"],
@@ -165,7 +254,18 @@ luces: [
 ["Frenas de golpe en una autopista por un atasco. ¿Cómo avisas a los de detrás?","Con las luces de emergencia","Con las largas","Con el claxon","Se avisa pisando el freno varias veces y, al quedar inmovilizado en autopista, con la luz de emergencia.","RGC art. 109"],
 ["¿Qué vehículos deben llevar siempre la luz de cruce encendida de día?","Las motocicletas","Los turismos","Los camiones","Las motos siempre. Los demás, por ejemplo, en carriles reversibles o túneles.","RGC art. 104"],
 ["Se te avería la luz de cruce y solo te queda una más débil. ¿Qué haces?","Bajar la velocidad para poder parar en la zona que iluminas","Seguir igual, con cuidado","Encender la antiniebla trasera","Debes poder detenerte dentro de la distancia que ves iluminada.","RGC art. 107"],
-["Vas a repostar gasolina. ¿Qué debe estar apagado?","El motor, las luces y el móvil","Solo el motor","Nada, si es diésel","Motor parado y apagadas las luces, la radio y los teléfonos móviles.","RGC art. 115"]
+["Vas a repostar gasolina. ¿Qué debe estar apagado?","El motor, las luces y el móvil","Solo el motor","Nada, si es diésel","Motor parado y apagadas las luces, la radio y los teléfonos móviles.","RGC art. 115"],
+["¿Qué indica el testigo azul del cuadro?","Que llevas las luces de carretera","Que llevas las luces de cruce","Que el motor está frío","Si viene alguien de frente, cámbialas.","Símbolos normalizados del vehículo"],
+["Fuera de poblado, en una vía mal iluminada, ¿a partir de qué velocidad se usan las largas?","Más de 40 km/h","Más de 80 km/h","Más de 100 km/h","Siempre que no puedas deslumbrar a nadie.","RGC art. 100"],
+["¿Puedes llevar las largas con el coche parado?","No, está prohibido","Sí, para que te vean","Sí, en carretera","Deslumbran sin necesidad.","RGC art. 100"],
+["De noche, por una calle de ciudad mal iluminada. ¿Qué luz llevas?","La de cruce","La de carretera","Solo la de posición","En poblado, cruce, aunque haya poca luz.","RGC art. 101"],
+["¿Cuándo se considera que una vía está mal iluminada?","Si no lees una matrícula a 10 metros","Si no ves el final de la calle","Si hay menos de cuatro farolas","También si no distingues un coche oscuro a 50 metros.","RGC art. 100"],
+["¿Puedes usar la antiniebla delantera con buen tiempo?","Solo en vías estrechas con muchas curvas","Sí, siempre que quieras","No, en ningún caso","La vía debe medir 6,50 m o menos y tener señales de curvas seguidas.","RGC art. 106"],
+["En ciudad quieres avisar a alguien sin usar el claxon. ¿Qué puedes hacer?","Dar ráfagas cortas sin deslumbrar","Dejar puestas las largas","Encender la antiniebla trasera","Las ráfagas pueden sustituir al claxon, incluso en poblado.","RGC art. 109"],
+["Tu coche queda averiado de noche en el arcén. ¿Qué luces dejas encendidas?","Las de posición, además de la emergencia","Ninguna, para no gastar batería","Las de carretera","Así los demás te ven con tiempo.","RGC art. 105 y 109"],
+["Fuera de ciudad, ¿puedes tocar el claxon para avisar de que vas a adelantar?","Sí","No, nunca","Solo a los camiones","En ciudad no se puede. Fuera, sí.","RGC art. 110"],
+["No te funcionan las luces de freno. ¿Cuál es el mayor riesgo?","Que te golpeen por detrás","Que se gaste la batería","Que no arranque el coche","Los de atrás no saben que estás frenando. Arréglalo enseguida.","Contenido de seguridad vial"],
+["Lloviznó hace un rato, ya no llueve y llevas la antiniebla trasera. ¿Qué haces?","Apagarla","Dejarla hasta llegar","Encender también las largas","Deslumbra a los de atrás. Es solo para condiciones muy malas.","RGC art. 106"]
 ],
 seguridad: [
 ["¿Quién debe llevar el cinturón en un coche?","Todos los ocupantes, en ciudad y en carretera","Solo los de delante","Solo en carretera","Es obligatorio para todos y en cualquier vía. No llevarlo cuesta 4 puntos al conductor sancionado.","RGC art. 117"],
@@ -182,7 +282,17 @@ seguridad: [
 ["Llevas al perro suelto por dentro del coche. ¿Es correcto?","No, no puede interferir con el conductor","Sí, si es pequeño","Sí, en el asiento delantero","Personas, animales y objetos deben ir colocados de modo que no interfieran contigo.","RGC art. 18"],
 ["Llevas una caja pesada en la bandeja trasera. ¿Qué pasa si frenas de golpe?","Saldría lanzada contra los ocupantes","Nada, pesa mucho","Ayuda a frenar","Todo lo suelto se convierte en un proyectil. Lo pesado, en el maletero, abajo y bien sujeto.","Seguridad vial"],
 ["Si bajas del coche en el arcén de una carretera, ¿qué debes ponerte?","El chaleco reflectante","Un casco","Nada, si es de día","El conductor debe llevarlo al ocupar la calzada o el arcén de vías interurbanas, también de día. Guárdalo dentro del habitáculo.","RGC art. 118"],
-["En moto por carretera, además del casco, ¿qué es obligatorio?","Guantes de protección y calzado cerrado","Solo una cazadora","Solo rodilleras","Los guantes son obligatorios en vías interurbanas y el calzado cerrado en todas.","RGC art. 118 (desde 1/10/2026)"]
+["En moto por carretera, además del casco, ¿qué es obligatorio?","Guantes de protección y calzado cerrado","Solo una cazadora","Solo rodilleras","Los guantes son obligatorios en vías interurbanas y el calzado cerrado en todas.","RGC art. 118 (desde 1/10/2026)"],
+["El airbag, ¿sustituye al cinturón?","No, funcionan juntos","Sí, en los coches nuevos","Sí, en ciudad","Sin cinturón, el airbag puede hacerte daño.","Contenido de seguridad vial"],
+["Llevas una tabla que no se puede dividir. ¿Cuánto puede salir por detrás de tu turismo?","El 15 % de la longitud del coche","El 30 % de la longitud del coche","Hasta tres metros","Si la carga se puede dividir, el límite baja al 10 %.","RGC art. 15"],
+["¿Puede sobresalir la carga por delante en un turismo?","No","Sí, hasta un metro","Sí, un 10 %","En un turismo solo se permite por detrás.","RGC art. 15"],
+["De noche, ¿cómo señalizas una carga que sale por detrás?","Con el panel V-20 y una luz roja","Con el panel V-20 y una luz blanca","Solo con un trapo rojo","La luz roja se añade de noche o con mala visibilidad.","RGC art. 15"],
+["Un niño mide 140 cm. ¿Necesita silla infantil?","No, usa el cinturón del coche","Sí, hasta los 18 años","Sí, hasta los 150 cm","La obligación llega hasta los 135 cm, incluidos.","RGC art. 117"],
+["Tu coche tiene 5 plazas. ¿Puede ir una sexta persona?","No","Sí, si es un niño en brazos","Sí, en trayectos cortos","No se pueden superar las plazas autorizadas.","RGC art. 9"],
+["¿Desde qué edad se puede ir de pasajero en moto, por norma general?","12 años","7 años","16 años","Desde los 7 solo con padre, madre, tutor o persona adulta autorizada por ellos.","RGC art. 12"],
+["Cargas mucho el maletero. ¿Qué pasa con las luces?","Suben y pueden deslumbrar","Bajan y alumbran menos","No cambia nada","La parte de atrás baja y el morro sube. Regula la altura de los faros.","Contenido de seguridad vial"],
+["Llevas la baca cargada. ¿Qué efecto tiene?","Más consumo y menos estabilidad","Menos consumo y más agarre","Solo hace más ruido","Sube el centro de gravedad y aumenta la resistencia del aire.","Contenido de seguridad vial"],
+["¿Cuándo se pueden abrir las puertas?","Con el coche totalmente parado","Cuando va muy despacio","Al ver el sitio donde aparcar","Y siempre mirando antes que no viene nadie.","RGC art. 114"]
 ],
 conductor: [
 ["¿Cuál es la tasa máxima de alcohol en aire espirado para un conductor general?","0,25 mg/l","0,50 mg/l","0,15 mg/l","0,25 mg/l en aire o 0,5 g/l en sangre.","RGC art. 20"],
@@ -202,7 +312,22 @@ conductor: [
 ["¿Durante cuánto tiempo hay que llevar la placa «L»?","1 año","2 años","6 meses","Un año, en la parte trasera izquierda del coche y bien visible.","Reglamento de Vehículos, V-13"],
 ["¿Cada cuánto se renueva el permiso B antes de los 65 años?","Cada 10 años","Cada 5 años","Cada 15 años","10 años hasta los 65 y, a partir de ahí, cada 5.","Reglamento de Conductores art. 12"],
 ["¿Qué puedes conducir con el permiso B?","Coches de hasta 3.500 kg y 9 plazas contando al conductor","Furgonetas de hasta 5.000 kg","Autobuses de 16 plazas","Hasta 3.500 kg de masa máxima autorizada y ocho pasajeros más el conductor.","Reglamento de Conductores art. 4"],
-["Con el permiso B, ¿qué remolque puedes llevar siempre?","Uno de hasta 750 kg","Uno de hasta 1.500 kg","Ninguno","Hasta 750 kg de masa máxima autorizada. Con remolques mayores hay límites para el conjunto.","Reglamento de Conductores art. 4"]
+["Con el permiso B, ¿qué remolque puedes llevar siempre?","Uno de hasta 750 kg","Uno de hasta 1.500 kg","Ninguno","Hasta 750 kg de masa máxima autorizada. Con remolques mayores hay límites para el conjunto.","Reglamento de Conductores art. 4"],
+["¿Cuántos puntos pierdes por llevar mal o no llevar el cinturón?","4","2","6","Lo mismo ocurre con el casco y las sillas infantiles.","Ley de Tráfico, anexo II"],
+["¿Cuántos puntos pierdes por conducir con drogas en el cuerpo?","6","4","3","Basta con que haya presencia de drogas.","Ley de Tráfico, anexo II"],
+["¿Cuántos puntos cuesta no guardar la distancia de seguridad?","4","2","3","Es una de las causas principales de los alcances.","Ley de Tráfico, anexo II"],
+["¿Cuántos puntos pierdes por conducir con auriculares?","3","1","6","Está prohibido llevar cualquier auricular conectado.","Ley de Tráfico, anexo II"],
+["Tiras una colilla por la ventanilla. ¿Cuántos puntos puedes perder?","6","2","Ninguno","Puede provocar un incendio o un accidente.","Ley de Tráfico, anexo II"],
+["Llevas en el coche un inhibidor de radares. ¿Qué pasa?","Está prohibido y son 6 puntos","Está permitido si va apagado","Solo es una falta leve","Los detectores también están prohibidos: 3 puntos.","Ley de Tráfico, anexo II"],
+["¿Cuál es el máximo de puntos que se puede tener?","15","12","20","Se llega con años sin sanciones firmes que quiten puntos.","Ley de Tráfico"],
+["Una multa grave es, por norma general, de…","200 euros","100 euros","500 euros","Leves, hasta 100. Graves, 200. Muy graves, 500. El exceso de velocidad tiene su propia tabla.","Ley de Tráfico, art. 80"],
+["Si pagas pronto una multa, ¿qué descuento hay?","El 50 %","El 20 %","No hay descuento","El plazo es de 20 días naturales y renuncias a presentar alegaciones.","Ley de Tráfico, art. 94"],
+["¿Qué efecto tiene beber un poco de alcohol?","Te sientes más seguro de lo que estás","Reaccionas más rápido","Ves mejor de noche","Baja la sensación de peligro y tardas más en reaccionar.","Contenido de seguridad vial"],
+["Un peatón provoca un accidente. ¿Pueden hacerle la prueba de alcohol?","Sí, si está implicado","No, solo a conductores","Solo si él quiere","Todos los usuarios implicados están obligados.","RGC art. 21"],
+["¿Cuándo programas el GPS?","Antes de salir, con el coche parado","En los semáforos","En las rectas largas","Tocarlo en marcha distrae tanto como el móvil.","RGC art. 18"],
+["¿Cuál es la tasa máxima de alcohol en sangre de un conductor novel?","0,3 g/l","0,5 g/l","0,8 g/l","Es el doble que la de aire: 0,15 mg/l.","RGC art. 20"],
+["¿Qué documentos debe llevar el coche?","Permiso de circulación y tarjeta de ITV","Factura de compra y contrato","Solo el recibo del seguro","Tú, además, llevas tu permiso de conducir.","Reglamento de Vehículos, art. 26"],
+["Has discutido y estás muy alterado. ¿Qué haces?","Calmarte antes de conducir","Conducir rápido para desahogarte","Llamar por el móvil al volante","Con enfado se arriesga más y se atiende menos.","Contenido de seguridad vial"]
 ],
 emergencia: [
 ["¿Qué significa PAS en un accidente?","Proteger, Avisar y Socorrer","Parar, Ayudar y Salir","Prevenir, Atender y Señalizar","En ese orden: primero proteges la zona, luego avisas al 112 y después socorres.","Primeros auxilios"],
@@ -220,7 +345,19 @@ emergencia: [
 ["Presencias un accidente sin estar implicado. ¿Tienes que ayudar?","Sí, auxiliar o pedir auxilio","No, no es asunto tuyo","Solo si conoces a la víctima","Es obligatorio auxiliar o pedir ayuda, salvo que ya no haga falta.","RGC art. 129"],
 ["Golpeas un coche aparcado y el dueño no está. ¿Qué haces?","Dejarle tu nombre y dirección","Irte si el daño es pequeño","Esperar 5 minutos e irte","Debes darle tus datos cuanto antes, directamente o a través de la policía.","RGC art. 129"],
 ["Tras un choque leve en una autovía, ¿dónde rellenas el parte?","En un lugar seguro fuera de la vía","En el arcén","En el carril, sin mover los coches","Está prohibido hacerlo en la plataforma de circulación.","RGC art. 130"],
-["Tu coche se para sobre un paso a nivel. ¿Qué es lo primero?","Sacar rápidamente a todos los ocupantes","Llamar al seguro","Revisar el motor","Primero las personas. Después intenta despejar la vía y avisar a los trenes y a los demás conductores.","RGC art. 97"]
+["Tu coche se para sobre un paso a nivel. ¿Qué es lo primero?","Sacar rápidamente a todos los ocupantes","Llamar al seguro","Revisar el motor","Primero las personas. Después intenta despejar la vía y avisar a los trenes y a los demás conductores.","RGC art. 97"],
+["¿A qué ritmo se hacen las compresiones en la RCP?","100-120 por minuto","40-60 por minuto","180-200 por minuto","En el centro del pecho y hundiendo unos 5 cm en una persona adulta.","Primeros auxilios"],
+["Llamas al 112. ¿Qué es lo primero que dices?","Dónde estás y qué ha pasado","Tu número de DNI","Quién tuvo la culpa","Con el lugar exacto ya pueden enviar ayuda. Luego, cuántos heridos hay.","Primeros auxilios"],
+["¿Cuándo cuelgas la llamada al 112?","Cuando te lo digan","En cuanto digas el lugar","Al ver llegar a otra persona","Pueden necesitar más datos o darte instrucciones.","Primeros auxilios"],
+["Alguien se ha quemado un brazo. ¿Qué haces?","Echar agua fresca un rato","Poner pasta de dientes","Reventar las ampollas","Ni cremas ni hielo directo. Y no arranques la ropa pegada.","Primeros auxilios"],
+["Un herido tiene un cristal clavado. ¿Qué haces?","No sacarlo y sujetarlo para que no se mueva","Sacarlo despacio","Empujarlo hacia dentro","Al sacarlo puede sangrar mucho más.","Primeros auxilios"],
+["Un herido te pide agua. ¿Qué haces?","No darle nada","Darle un poco de agua","Darle una bebida con azúcar","Puede atragantarse o necesitar una operación.","Primeros auxilios"],
+["Una persona se desmaya sin haberse golpeado y respira. ¿Cómo la pones?","De lado","Boca abajo","Sentada","Es la posición lateral de seguridad: evita que se ahogue.","Primeros auxilios"],
+["Hay heridos graves en un accidente. ¿Puedes mover los coches?","No, salvo por la seguridad","Sí, para despejar la vía","Sí, si lo piden otros","Hay que conservar las huellas hasta que llegue la autoridad.","RGC art. 129"],
+["Ya hay agentes y sanitarios en un accidente. ¿Qué haces al pasar?","Seguir sin estorbar","Parar a mirar","Ir despacio para hacer fotos","Los mirones provocan atascos y nuevos choques.","Contenido de seguridad vial"],
+["Tu coche se avería en un túnel, pero todavía anda. ¿Qué haces?","Seguir hasta salir del túnel","Parar enseguida en tu carril","Dar la vuelta","Si no llegas, busca una zona reservada para emergencias.","RGC art. 97"],
+["Se incendia tu coche en un túnel. ¿Cómo lo dejas?","A la derecha, motor apagado y llave puesta","En el centro, cerrado con llave","Con el motor en marcha","La llave puesta permite que los equipos lo aparten.","RGC art. 97"],
+["¿Qué es el sistema eCall?","Una llamada automática al 112 tras un choque fuerte","Un aviso de radar","El manos libres del coche","Envía la posición del coche a emergencias.","Contenido de seguridad vial"]
 ],
 coche: [
 ["¿Cuál es la profundidad mínima legal del dibujo de los neumáticos?","1,6 mm","1 mm","3 mm","1,6 mm en las ranuras principales. Los neumáticos llevan testigos de desgaste para comprobarlo.","Reglamento de Vehículos, anexo VII"],
@@ -239,6 +376,19 @@ coche: [
 ["Hay viento lateral fuerte. ¿Qué haces?","Reducir y sujetar firme el volante","Acelerar para pasar antes","Soltar el volante un poco","Cuidado al adelantar camiones o salir de un túnel: el viento cambia de golpe.","Conducción segura"],
 ["Los amortiguadores en mal estado…","Aumentan la distancia de frenado","Solo hacen ruido","Reducen el consumo","La rueda pierde contacto con el suelo: peor frenada y menos estabilidad.","El vehículo"],
 ["¿Qué debes llevar obligatoriamente en un turismo?","Baliza V-16, chaleco y rueda de repuesto o sistema alternativo","Botiquín, extintor y triángulos","Solo la documentación","Extintor y botiquín son muy recomendables, pero no obligatorios en un turismo.","Reglamento de Vehículos, anexo XII"],
-["¿Qué distintivo ambiental lleva un coche eléctrico puro?","Cero emisiones (azul)","ECO (azul y verde)","C (verde)","Los eléctricos de batería llevan el distintivo 0.","Reglamento de Vehículos, anexo II"]
+["¿Qué distintivo ambiental lleva un coche eléctrico puro?","Cero emisiones (azul)","ECO (azul y verde)","C (verde)","Los eléctricos de batería llevan el distintivo 0.","Reglamento de Vehículos, anexo II"],
+["¿Cuándo se mira el nivel de aceite?","Con el motor frío y en llano","Con el motor en marcha","En una cuesta","Tiene que quedar entre el mínimo y el máximo.","Mantenimiento básico"],
+["Se enciende el testigo de los frenos en marcha y el de estacionamiento está quitado. ¿Qué haces?","Parar en lugar seguro y pedir ayuda","Seguir hasta la próxima revisión","Pisar más fuerte y continuar","Puede faltar líquido y quedarte sin frenos.","Mantenimiento básico"],
+["Un neumático con demasiada presión se gasta más…","Por el centro","Por los bordes","Por un solo lado","Con poca presión se gastan los bordes.","Mantenimiento básico"],
+["Vas a viajar con el coche muy cargado. ¿Qué haces con los neumáticos?","Poner la presión para carga del manual","Bajar la presión","No tocarlos","El manual o la puerta indican la presión con carga.","Mantenimiento básico"],
+["Revienta una rueda a 100 km/h. ¿Qué haces?","Sujetar fuerte el volante y no frenar de golpe","Frenar a fondo","Girar rápido al arcén","Deja que pierda velocidad y sal con suavidad.","Contenido de seguridad vial"],
+["¿En qué ruedas se ponen las cadenas?","En las ruedas motrices","Siempre en las traseras","Siempre en las delanteras","Las motrices son las que mueven el coche.","Contenido de seguridad vial"],
+["¿Cómo arrancas en nieve sin que patinen las ruedas?","Con suavidad y una marcha larga","Acelerando a fondo en primera","Con el freno de mano puesto","Si aceleras de golpe, las ruedas pierden agarre.","Contenido de seguridad vial"],
+["Una carretera está inundada y no ves la profundidad. ¿Qué haces?","No cruzar y buscar otro camino","Cruzar rápido","Seguir al coche de delante","Con poca agua, el coche ya puede flotar y ser arrastrado.","Contenido de seguridad vial"],
+["Acabas de pasar un charco profundo. ¿Qué haces?","Pisar suave el freno para secarlo","Acelerar para secar las ruedas","Apagar el motor","Los frenos mojados frenan peor.","Contenido de seguridad vial"],
+["Tu turismo tiene 7 años. ¿Cada cuánto pasa la ITV?","Cada 2 años","Cada año","Cada 4 años","Entre 4 y 10 años, cada dos. Después, cada año.","Normativa de ITV"],
+["Hay niebla espesa. ¿Cómo conduces?","Despacio, con más distancia y sin adelantar","Muy cerca del de delante, para verlo","Con las largas, para ver mejor","Las largas rebotan en la niebla y te deslumbran.","Contenido de seguridad vial"],
+["Frenas de emergencia en un coche con ABS y el pedal vibra. ¿Qué haces?","Seguir pisando a fondo","Soltar y volver a pisar","Levantar el pie","La vibración es normal: el ABS está trabajando.","Contenido de seguridad vial"],
+["Llueve tras muchos días secos. ¿Cuándo resbala más el asfalto?","Con las primeras gotas","Tras una hora de lluvia","Cuando ya está seco","El agua se mezcla con polvo y grasa.","Contenido de seguridad vial"]
 ]
 };
