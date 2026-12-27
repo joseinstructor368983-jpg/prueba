@@ -30,7 +30,8 @@ button,input{font:inherit;color:inherit} button{cursor:pointer;touch-action:mani
 .boton{display:flex;align-items:center;justify-content:center;gap:8px;width:100%;min-height:54px;padding:12px 18px;border:0;border-radius:12px;background:var(--senal);color:#fff;font-weight:700;font-size:18px;text-align:center}
 .boton.sec{background:var(--azulito);color:var(--tinta)} .boton:active{transform:translateY(1px)}
 .boton[disabled]{opacity:.45;cursor:default}
-.boton+.boton{margin-top:10px}
+.boton+.boton{margin-top:10px} a.boton{text-decoration:none}
+.datos{padding-left:22px;margin:0 0 12px} .datos li{margin-bottom:7px}
 .volver{display:inline-flex;align-items:center;gap:6px;min-height:44px;padding:0;border:0;background:none;color:var(--enlace);font-weight:600}
 
 /* Inicio */
@@ -115,6 +116,7 @@ const $ = (s, d = document) => d.querySelector(s), cuerpo = $('#cuerpo'), dlg = 
 const esc = t => String(t).replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
 const mezcla = a => { a = [...a]; for (let i = a.length; i > 1;) { const j = Math.floor(Math.random() * i--); [a[i], a[j]] = [a[j], a[i]]; } return a; };
 const FALLOS_MAX = 3, MINUTOS = 30, CLAVE = 'carnet-b';
+const DGT = 'https://www.dgt.es/nuestros-servicios/permisos-de-conducir/obtener-un-nuevo-permiso-de-conducir/requisitos-preparacion-y-presentacion-a-examen/';
 
 // ---------- Banco: preguntas escritas + una por cada señal ----------
 const pos = Object.fromEntries(SENALES.map((s, i) => [s[0], i]));
@@ -210,7 +212,9 @@ const V = {
       ${fila('test:rapido', '', 'Test rápido', '10 preguntas con explicación al momento')}
       ${fila('test:fallos', '', 'Repasar fallos', fallos().length ? `Pendientes: ${fallos().length}. Salen al acertarlas dos veces` : 'Aquí aparecerán las que falles')}
       ${fila('test:catalogo', '', 'Test de señales', '10 señales del catálogo oficial')}
-    </ul><h2>Por temas</h2><ul class="lista">${TEMAS.map(t => fila('test:' + t.id, icono(t.icono), t.nombre, `${sabidas(ids[t.id])} de ${ids[t.id].length} acertadas`)).join('')}</ul>`,
+    </ul><h2>Por temas</h2><ul class="lista">${TEMAS.map(t => fila('test:' + t.id, icono(t.icono), t.nombre, `${sabidas(ids[t.id])} de ${ids[t.id].length} acertadas`)).join('')}</ul>
+    <h2>Cómo es el examen de verdad</h2><ul class="datos"><li>30 preguntas con tres respuestas. Solo una es buena.</li><li>La DGT ha anunciado una pregunta con un vídeo de una situación de riesgo, que se puede ver 3 veces. Aquí no la tenemos.</li><li>El vídeo puede darte algo más de ${MINUTOS} minutos. Confirma el tiempo en tu autoescuela.</li></ul>
+    <p>Antes de presentarte, haz también los tests oficiales. Son gratis y sin registrarte.</p><a class="boton sec" href="${DGT}" target="_blank" rel="noopener">Ver los tests de la DGT</a>`,
   senales: () => `<h1 tabindex="-1">Señales</h1><p class="suave">Toca una para ver qué significa.</p><label for="bus" class="suave">Buscar por nombre o código</label><input id="bus" class="buscar" type="search" autocomplete="off" value="${esc(filtro.t)}"><div class="filtros" role="group" aria-label="Tipo de señal">${[['', 'Todas'], ['P', 'Peligro'], ['R', 'Prohibición y obligación'], ['S', 'Información']].map(([k, n]) => `<button data-a="filtro:${k}" aria-pressed="${filtro.k === k}">${n}</button>`).join('')}</div><div id="cat"></div>`,
   haciendo: () => E.test ? (E.test.fin ? resultado() : pregunta()) : V.test()
 };
