@@ -1,0 +1,335 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<title>Carnet B fácil</title>
+<meta name="claude:search" content="Aplicación para preparar el examen teórico del permiso B: temario sencillo por temas, tests con explicación, simulacro de examen de 30 preguntas, repaso de fallos y catálogo de señales de tráfico.">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Overpass:wght@400;600;700;900&display=swap">
+<style>
+:root{
+  color-scheme:light dark;
+  --fondo:light-dark(#f3f6fa,#10141a); --hoja:light-dark(#fff,#1a2029); --tinta:light-dark(#141a22,#eef2f7);
+  --suave:light-dark(#525d6b,#aab4c1); --linea:light-dark(#d5dce5,#323b47);
+  --senal:#0a4fd0; --enlace:light-dark(#0a4fd0,#8db5ff); --azulito:light-dark(#e3ecfc,#1c2c4b);
+  --bien:light-dark(#00703a,#5fd394); --bienf:light-dark(#e0f4e8,#12331f);
+  --mal:light-dark(#c4101c,#ff9a96); --malf:light-dark(#fde8e8,#431a1c);
+  --cielo:light-dark(#cfe4fb,#1b2942); --monte:light-dark(#a9c98a,#26402f); --monte2:light-dark(#8db56b,#1e3427);
+}
+:root[data-theme=light]{color-scheme:light} :root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box} html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--fondo);color:var(--tinta);font:400 17px/1.5 Overpass,"Segoe UI",system-ui,sans-serif;overflow-wrap:break-word}
+main{max-width:680px;margin:0 auto;padding:calc(16px + env(safe-area-inset-top)) 16px calc(104px + env(safe-area-inset-bottom))}
+h1{font-size:30px;line-height:1.15;font-weight:900;margin:8px 0 6px;text-wrap:balance} h1:focus{outline:none}
+h2{font-size:21px;line-height:1.25;font-weight:700;margin:32px 0 10px} h3{font-size:18px;margin:0 0 6px}
+p{margin:0 0 10px;text-wrap:pretty} .suave{color:var(--suave)} a{color:var(--enlace)}
+button,input{font:inherit;color:inherit} button{cursor:pointer;touch-action:manipulation}
+:focus-visible{outline:3px solid var(--enlace);outline-offset:2px}
+.boton{display:flex;align-items:center;justify-content:center;gap:8px;width:100%;min-height:54px;padding:12px 18px;border:0;border-radius:12px;background:var(--senal);color:#fff;font-weight:700;font-size:18px;text-align:center}
+.boton.sec{background:var(--azulito);color:var(--tinta)} .boton:active{transform:translateY(1px)}
+.boton[disabled]{opacity:.45;cursor:default}
+.boton+.boton{margin-top:10px}
+.volver{display:inline-flex;align-items:center;gap:6px;min-height:44px;padding:0;border:0;background:none;color:var(--enlace);font-weight:600}
+
+/* Inicio */
+.via{border-radius:16px 16px 0 0;overflow:hidden;display:block;width:100%;margin-top:12px}
+#cochecito{transition:transform .8s cubic-bezier(.2,.7,.2,1)}
+.panel{display:block;width:100%;text-align:left;border:0;padding:6px;background:var(--senal);color:#fff;border-radius:0 0 16px 16px}
+.panel>span{display:grid;grid-template-columns:1fr auto;gap:2px 12px;align-items:center;border:2.5px solid #fff;border-radius:11px;padding:16px}
+.panel b{font-size:25px;line-height:1.15;font-weight:900} .panel small{font-size:16px;grid-column:1} .panel svg{grid-column:2;grid-row:1/3}
+.avance{display:flex;justify-content:space-between;gap:12px;margin:12px 0 0;color:var(--suave);font-size:16px}
+.avance b{color:var(--tinta)}
+.lista{list-style:none;margin:0;padding:0;background:var(--hoja);border-radius:14px;border:1px solid var(--linea)}
+.lista li+li{border-top:1px solid var(--linea)}
+.fila{display:grid;grid-template-columns:auto 1fr auto;gap:14px;align-items:center;width:100%;min-height:68px;padding:10px 14px;border:0;background:none;text-align:left}
+.fila.sin{grid-template-columns:1fr auto}
+.fila b{display:block;font-size:18px;line-height:1.25} .fila small{font-size:15px;line-height:1.35;color:var(--suave);display:block;margin-top:2px}
+.fila em{font-style:normal;font-size:15px;color:var(--suave);white-space:nowrap} .fila em.ok{color:var(--bien);font-weight:700}
+.flecha{width:10px;height:10px;border:solid var(--suave);border-width:2.5px 2.5px 0 0;transform:rotate(45deg);margin-right:4px}
+.examenes{display:flex;flex-wrap:wrap;gap:8px;padding:0;margin:0;list-style:none}
+.examenes li{padding:8px 12px;border-radius:10px;background:var(--malf);color:var(--mal);font-weight:700;font-size:16px} .examenes li.ok{background:var(--bienf);color:var(--bien)}
+
+/* Señales */
+.s{display:block;width:56px;aspect-ratio:1;background:#fff url(senales.webp) no-repeat;background-size:1600% 1500%;border-radius:10px;border:1px solid var(--linea);flex:none}
+.ele{display:grid;place-items:center;width:56px;aspect-ratio:1;border-radius:10px;background:#00843d;color:#fff;font-weight:900;font-size:36px;line-height:1;padding-top:6px}
+.tira{display:grid;grid-template-columns:repeat(auto-fill,minmax(84px,1fr));gap:10px} .tira button,.cat button{align-self:start;border:0;background:none;padding:0;text-align:center;font-size:14px;line-height:1.25;min-width:0}
+.tira .s,.cat .s{width:100%;margin-bottom:4px}
+.cat{display:grid;grid-template-columns:repeat(auto-fill,minmax(98px,1fr));gap:16px 12px;margin-top:16px}
+.buscar{width:100%;min-height:50px;padding:10px 14px;border:1.5px solid var(--linea);border-radius:12px;background:var(--hoja);margin:8px 0 12px}
+.filtros{display:flex;flex-wrap:wrap;gap:8px} .filtros button{min-height:44px;padding:6px 14px;border-radius:22px;border:1.5px solid var(--linea);background:var(--hoja);font-size:16px}
+.filtros [aria-pressed=true]{background:var(--senal);border-color:var(--senal);color:#fff;font-weight:700}
+
+/* Temario */
+.tema ul,.tema ol{margin:0 0 12px;padding-left:22px} .tema li{margin-bottom:7px} .tema li::marker{color:var(--enlace);font-weight:700}
+.bloque{border-top:1px solid var(--linea);padding-top:20px;margin-top:20px} .bloque h2{margin:0 0 10px}
+table{width:100%;border-collapse:collapse;margin:0 0 12px;background:var(--hoja);border-radius:12px;overflow:hidden} th{font-size:15px;color:var(--suave);font-weight:600}
+th,td{text-align:left;padding:10px 12px;border-bottom:1px solid var(--linea);vertical-align:top} tr:last-child td{border-bottom:0} td+td{font-weight:700;font-variant-numeric:tabular-nums}
+figure{margin:0 0 14px} figure svg{display:block;width:100%;border-radius:12px;font-family:Overpass,system-ui,sans-serif} figcaption{font-size:15px;color:var(--suave);margin-top:6px}
+.barras>div{display:grid;grid-template-columns:78px 1fr 50px;gap:8px;align-items:center;margin-bottom:8px} .barras em{font-style:normal;font-weight:700;text-align:right}
+.pista{display:flex;height:22px} .pista i{background:var(--enlace)} .pista i.b{background:light-dark(#d8232f,#e0555c);margin-left:2px}
+.truco{background:var(--azulito);border-radius:14px;padding:16px;margin:24px 0} .truco p{margin:0}
+
+/* Test */
+.cab{display:grid;grid-template-columns:44px 1fr auto;gap:10px;align-items:center;margin-bottom:14px}
+.cab button{width:44px;height:44px;border:0;background:none;padding:10px;color:var(--suave)}
+.barra{height:10px;border-radius:5px;background:var(--linea);overflow:hidden} .barra i{display:block;height:100%;background:#00a14b}
+.cuenta{font-weight:700;font-variant-numeric:tabular-nums;min-width:52px;text-align:right}
+.preg{font-size:23px;line-height:1.3;font-weight:700;margin:6px 0 18px} .grande{width:min(190px,48vw);margin:0 auto 16px}
+.op{display:grid;grid-template-columns:34px 1fr;gap:12px;align-items:center;width:100%;min-height:62px;padding:12px 14px;margin-bottom:10px;border:2px solid var(--linea);border-radius:14px;background:var(--hoja);text-align:left;color:var(--tinta);line-height:1.35;opacity:1}
+.op i{font-style:normal;display:grid;place-items:center;width:34px;height:34px;border-radius:50%;background:var(--azulito);font-weight:700;padding-top:3px;line-height:1}
+.op.elegida{border-color:var(--enlace);background:var(--azulito)} .op.elegida i{background:var(--senal);color:#fff}
+.op.bien{border-color:var(--bien);background:var(--bienf)} .op.bien i{background:var(--bien);color:var(--hoja)}
+.op.mal{border-color:var(--mal);background:var(--malf)} .op.mal i{background:var(--mal);color:var(--hoja)}
+.porque{border-radius:14px;padding:16px;margin:16px 0;background:var(--bienf)} .porque.no{background:var(--malf)} .porque b{font-size:20px;color:var(--bien)} .porque.no b{color:var(--mal)} .porque p{margin:4px 0 0} .porque small{display:block;font-size:14px;margin-top:8px;color:var(--suave)}
+.nuevo{display:inline-block;font-size:14px;font-weight:700;padding:3px 9px;border-radius:6px;background:var(--senal);color:#fff}
+.pie{position:sticky;bottom:0;background:var(--fondo);padding:10px 0 calc(12px + env(safe-area-inset-bottom));display:flex;gap:10px} .pie .boton{margin:0}
+.pie[hidden]{display:none}
+.haciendo main{padding-bottom:0;min-height:100dvh;display:flex;flex-direction:column} .haciendo #cuerpo{flex:1} .haciendo nav{display:none}
+.numeros{display:grid;grid-template-columns:repeat(auto-fill,minmax(44px,1fr));gap:6px;margin:20px 0} .numeros button{height:44px;border-radius:8px;border:1.5px solid var(--linea);background:var(--hoja);font-size:16px;padding:0} .numeros .hecha{background:var(--azulito);border-color:transparent;font-weight:700} .numeros [aria-current]{outline:2.5px solid var(--enlace)}
+.nota{text-align:center;padding:26px 16px;border-radius:16px;margin:8px 0 18px;background:var(--bienf)} .nota.no{background:var(--malf)} .nota.medio{background:var(--azulito)} .nota.medio h1{color:var(--tinta)} .nota strong{display:block;font-size:52px;line-height:1.1;font-weight:900} .nota h1{color:var(--bien)} .nota.no h1{color:var(--mal)}
+.rep{border-top:1px solid var(--linea);padding:18px 0} .rep .s{width:92px;margin-bottom:10px} .rep p{margin:0 0 6px} .rep .r{font-weight:700;color:var(--bien)} .rep .x{color:var(--mal)}
+
+nav{position:fixed;inset:auto 0 0;background:var(--hoja);border-top:1px solid var(--linea);padding-bottom:env(safe-area-inset-bottom);z-index:2} nav div{max-width:680px;margin:auto;display:grid;grid-template-columns:repeat(4,1fr)}
+nav a{display:grid;justify-items:center;gap:2px;padding:9px 2px 8px;font-size:14px;font-weight:600;text-decoration:none;color:var(--suave)} nav a[aria-current]{color:var(--enlace)} nav svg{width:26px;height:26px;fill:none;stroke:currentColor;stroke-width:2;stroke-linejoin:round;stroke-linecap:round}
+dialog{border:0;border-radius:18px;padding:22px;background:var(--hoja);color:var(--tinta);width:min(420px,calc(100vw - 32px));max-height:calc(100dvh - 40px)} dialog::backdrop{background:#0009} dialog .s{width:200px;margin:0 auto 14px} dialog h2{margin:0 0 6px}
+@media (prefers-reduced-motion:reduce){*{transition:none!important}}
+</style>
+</head>
+<body>
+<main><div id="cuerpo"></div></main>
+<nav aria-label="Secciones"><div>
+<a href="#inicio"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 11l9-8 9 8v10h-6v-6H9v6H3z"/></svg>Inicio</a>
+<a href="#temario"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 6c-2-2-5-2-9-2v15c4 0 7 0 9 2 2-2 5-2 9-2V4c-4 0-7 0-9 2zM12 6v15"/></svg>Temario</a>
+<a href="#test"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 3h16v18H4zM8 9l2 2 4-4M8 16h8"/></svg>Test</a>
+<a href="#senales"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l10 18H2zM12 10v5M12 18v.01"/></svg>Señales</a>
+</div></nav>
+<dialog id="dlg" aria-labelledby="dlgt"></dialog>
+<script src="senales.js"></script>
+<script src="preguntas.js"></script>
+<script src="temario.js"></script>
+<script>
+{
+const $ = (s, d = document) => d.querySelector(s), cuerpo = $('#cuerpo'), dlg = $('#dlg');
+const esc = t => String(t).replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
+const mezcla = a => { a = [...a]; for (let i = a.length; i > 1;) { const j = Math.floor(Math.random() * i--); [a[i], a[j]] = [a[j], a[i]]; } return a; };
+const FALLOS_MAX = 3, MINUTOS = 30, CLAVE = 'carnet-b';
+
+// ---------- Banco: preguntas escritas + una por cada señal ----------
+const pos = Object.fromEntries(SENALES.map((s, i) => [s[0], i]));
+const huella = t => { let h = 5381; for (const c of t) h = (h * 33 ^ c.codePointAt(0)) >>> 0; return h.toString(36); };
+const BANCO = {}, ids = {};
+for (const t of TEMAS) ids[t.id] = PREGUNTAS[t.id].map(([p, ok, m1, m2, por, fuente, senal]) => {
+  const id = t.id + '-' + huella(p + (senal || ''));
+  BANCO[id] = { id, tema: t.id, p, ops: [ok, m1, m2], por, fuente, senal };
+  return id;
+});
+const ESCRITAS = Object.keys(BANCO);
+const familia = c => c[0] + (c[0] === 'R' ? (c.length > 4 && /^R-\d{3}/.test(c) ? c[2] : '0') : '');
+const nombre = s => s[1].replace(/\.$/, '');
+// Señales con el mismo nombre no pueden ser a la vez correcta y distractor.
+ids.catalogo = SENALES.filter(s => SENALES.filter(o => familia(o[0]) === familia(s[0]) && nombre(o) !== nombre(s)).length > 1).map(s => {
+  const id = 'catalogo-' + s[0];
+  BANCO[id] = { id, tema: 'catalogo', p: '¿Qué indica esta señal?', ops: null, por: s[2], fuente: 'Señal ' + s[0] + ', catálogo oficial', senal: s[0] };
+  return id;
+});
+function opciones(q) {
+  if (q.ops) return q.ops;
+  const i = pos[q.senal], n = nombre(SENALES[i]), vistos = new Set([n]), cerca = [];
+  for (const o of SENALES.filter(o => familia(o[0]) === familia(q.senal)).sort((a, b) => Math.abs(pos[a[0]] - i) - Math.abs(pos[b[0]] - i)))
+    if (!vistos.has(nombre(o))) { vistos.add(nombre(o)); cerca.push(nombre(o)); }
+  return [n, ...mezcla(cerca.slice(0, 8)).slice(0, 2)];
+}
+
+// ---------- Progreso (se queda en este dispositivo) ----------
+const vacio = () => ({ q: {}, leido: {}, ex: [], test: null });
+let E = vacio(), guarda = true;
+try { E = { ...E, ...JSON.parse(localStorage.getItem(CLAVE) || '{}') }; } catch { guarda = false; }
+const salva = () => { try { localStorage.setItem(CLAVE, JSON.stringify(E)); } catch { guarda = false; } };
+// q[id] = [aciertos seguidos, está en repaso]
+const apunta = (id, ok) => { const r = E.q[id] || [0, 0]; const a = ok ? r[0] + 1 : 0; E.q[id] = [a, ok ? (r[1] && a < 2 ? 1 : 0) : 1]; };
+const sabida = id => (E.q[id]?.[0] || 0) > 0;
+const fallos = () => Object.keys(E.q).filter(id => BANCO[id] && E.q[id][1]);
+const sabidas = l => l.filter(sabida).length;
+const testValido = t => t && Array.isArray(t.l) && t.l.length && t.l.every(x => BANCO[x.id]);
+if (!testValido(E.test)) E.test = null;
+
+// ---------- Piezas ----------
+const dibSenal = (c, clase = '', alt = '') => { const i = pos[c]; return `<span class="s ${clase}" ${alt ? `role="img" aria-label="${esc(alt)}"` : 'aria-hidden="true"'} style="background-position:${i % 16 / 15 * 100}% ${Math.floor(i / 16) / 14 * 100}%"></span>`; };
+const icono = c => c === 'L' ? '<span class="ele" aria-hidden="true">L</span>' : dibSenal(c);
+const flecha = '<span class="flecha" aria-hidden="true"></span>';
+const fila = (acc, izq, t, sub, der = flecha) => `<li><button class="fila ${izq ? '' : 'sin'}" data-a="${acc}">${izq}<span><b>${t}</b><small>${sub}</small></span>${der}</button></li>`;
+const tema = id => TEMAS.find(t => t.id === id);
+function siguiente() {
+  for (const t of TEMAS) {
+    if (!E.leido[t.id]) return { a: 'ir:tema-' + t.id, t: t.nombre, s: 'Leer el tema' };
+    if (sabidas(ids[t.id]) < ids[t.id].length * .7) return { a: 'test:' + t.id, t: t.nombre, s: 'Hacer el test del tema' };
+  }
+  if (fallos().length > 5) return { a: 'test:fallos', t: 'Repasar fallos', s: 'Antes de otro examen' };
+  return { a: 'test:examen', t: 'Examen completo', s: 'Como el de verdad' };
+}
+
+// ---------- Pantallas ----------
+const V = {
+  inicio() {
+    const n = sabidas(ESCRITAS), pct = Math.round(n / ESCRITAS.length * 100), s = siguiente(), f = fallos().length, x = 34 + pct / 100 * 268;
+    return `<h1 tabindex="-1">Tu camino al carnet B</h1>
+    <svg class="via" viewBox="0 0 360 132" role="img" aria-label="Has recorrido el ${pct} % del camino">
+      <rect width="360" height="132" fill="var(--cielo)"/><path d="M0 92Q60 38 130 78T270 62T360 84V132H0z" fill="var(--monte)"/><path d="M0 100Q90 70 180 94T360 92V132H0z" fill="var(--monte2)"/>
+      <path d="M0 98h360v34H0z" fill="#3c4148"/><path d="M0 115h360" stroke="#fff" stroke-width="3" stroke-dasharray="18 14"/>
+      <path d="M340 98V44" stroke="#8a929c" stroke-width="4"/><path d="M340 44h-34v22h34z" fill="#fff" stroke="#111" stroke-width="1.5"/>${[0, 1, 2, 3, 4, 5].map(i => `<path d="M${306 + i * 5.67} ${44 + i % 2 * 11}h5.67v11h-5.67z" fill="#111"/>`).join('')}
+      <g id="cochecito" style="transform:translate(${x}px,92px)"><path d="M-27 10V0q0-4 5-5l7-1 8-11q2-3 6-3H9q4 0 6 3l7 11 4 1q4 1 4 5v10z" fill="#e30613"/><path d="M-9-7l6-9h5v9zM5-7v-9h3q2 0 3 2l4 7z" fill="#dcebff"/><rect x="-26" y="-4" width="11" height="12" rx="1.5" fill="#00843d"/><path d="M-22.500-1.500v6.500h4" stroke="#fff" stroke-width="2" fill="none"/><g fill="#111" stroke="#c9cfd6" stroke-width="3"><circle cx="-13" cy="11" r="6"/><circle cx="17" cy="11" r="6"/></g></g>
+    </svg>
+    <button class="panel" data-a="${s.a}"><span><b>${s.t}</b><small>${s.s}</small><svg width="46" height="46" viewBox="0 0 46 46" aria-hidden="true"><path d="M4 23h34M25 9l14 14-14 14" fill="none" stroke="#fff" stroke-width="7"/></svg></span></button>
+    <p class="avance"><span><b>${n}</b> de ${ESCRITAS.length} preguntas acertadas</span><b>${pct} %</b></p>
+    ${E.test ? `<button class="boton" data-a="seguir">Continuar el test a medias</button>` : ''}
+    <h2>Practicar</h2><ul class="lista">
+      ${fila('test:rapido', '', 'Test rápido', '10 preguntas de todo')}
+      ${fila('test:examen', '', 'Examen completo', `30 preguntas en ${MINUTOS} minutos`)}
+      ${f ? fila('test:fallos', '', 'Repasar fallos', f === 1 ? 'Tienes 1 pregunta pendiente' : `Tienes ${f} preguntas pendientes`) : ''}
+    </ul>
+    ${E.ex.length ? `<h2>Tus últimos exámenes</h2><ul class="examenes">${E.ex.slice(-6).map(x => `<li class="${x <= FALLOS_MAX ? 'ok' : ''}">${x <= FALLOS_MAX ? 'Aprobado' : 'Suspenso'}, ${x} ${x === 1 ? 'fallo' : 'fallos'}</li>`).join('')}</ul>` : ''}
+    <h2>Normas nuevas de 2026</h2><p class="suave">Los libros antiguos pueden no traerlas.</p><ul class="lista">${NOVEDADES.map(([t, d, id]) => fila('ir:tema-' + id, '', t, d)).join('')}</ul>
+    <h2>Sobre esta aplicación</h2>
+    <p class="suave">Las preguntas son propias, con el estilo del examen, y salen del <a href="https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514" target="_blank" rel="noopener">Reglamento oficial de Circulación (BOE)</a>. No son las de la DGT ni una aplicación suya. Si algo no cuadra con tu autoescuela, pregunta allí.</p>
+    <p class="suave">${guarda ? 'Tu progreso se guarda solo en este dispositivo.' : 'Este navegador no deja guardar el progreso: se perderá al cerrar.'}</p>
+    <button class="boton sec" data-a="borrar">Empezar de cero</button>`;
+  },
+  temario: () => `<h1 tabindex="-1">Temario</h1><p class="suave">Temas cortos. Lee uno y haz su test.</p><ul class="lista">${TEMAS.map(t => { const n = sabidas(ids[t.id]), m = ids[t.id].length; return fila('ir:tema-' + t.id, icono(t.icono), t.nombre, t.resumen, `<em class="${n === m ? 'ok' : ''}">${n}/${m}</em>`); }).join('')}</ul>`,
+  tema(id) {
+    const t = tema(id), i = TEMAS.indexOf(t), sig = TEMAS[i + 1];
+    return `<div class="tema"><button class="volver" data-a="ir:temario">Volver al temario</button><h1 tabindex="-1">${t.nombre}</h1><p class="suave">${t.resumen}</p>
+    ${t.bloques.map(([h, ...c]) => `<section class="bloque"><h2>${h}</h2>${c.map(x => Array.isArray(x) ? `<ul>${x.map(l => `<li>${l}</li>`).join('')}</ul>` : x[0] === '<' ? x : `<p>${x}</p>`).join('')}</section>`).join('')}
+    <div class="truco"><h3>Truco para recordarlo</h3><p>${t.truco}</p></div>
+    ${t.senales.length ? `<h2>Señales de este tema</h2><div class="tira">${t.senales.map(c => `<button data-a="senal:${c}">${dibSenal(c)}${esc(nombre(SENALES[pos[c]]))}</button>`).join('')}</div>` : ''}
+    <h2>¿Lo tienes?</h2><button class="boton" data-a="test:${id}">Hacer el test del tema</button>${sig ? `<button class="boton sec" data-a="ir:tema-${sig.id}">Siguiente: ${sig.nombre}</button>` : ''}</div>`;
+  },
+  test: () => `<h1 tabindex="-1">Test</h1>${E.test ? '<button class="boton" data-a="seguir">Continuar el test a medias</button><p></p>' : ''}<ul class="lista">
+      ${fila('test:examen', '', 'Examen completo', `30 preguntas, ${MINUTOS} minutos, máximo ${FALLOS_MAX} fallos`)}
+      ${fila('test:rapido', '', 'Test rápido', '10 preguntas con explicación al momento')}
+      ${fila('test:fallos', '', 'Repasar fallos', fallos().length ? `Pendientes: ${fallos().length}. Salen al acertarlas dos veces` : 'Aquí aparecerán las que falles')}
+      ${fila('test:catalogo', '', 'Test de señales', '10 señales del catálogo oficial')}
+    </ul><h2>Por temas</h2><ul class="lista">${TEMAS.map(t => fila('test:' + t.id, icono(t.icono), t.nombre, `${sabidas(ids[t.id])} de ${ids[t.id].length} acertadas`)).join('')}</ul>`,
+  senales: () => `<h1 tabindex="-1">Señales</h1><p class="suave">Toca una para ver qué significa.</p><label for="bus" class="suave">Buscar por nombre o código</label><input id="bus" class="buscar" type="search" autocomplete="off" value="${esc(filtro.t)}"><div class="filtros" role="group" aria-label="Tipo de señal">${[['', 'Todas'], ['P', 'Peligro'], ['R', 'Prohibición y obligación'], ['S', 'Información']].map(([k, n]) => `<button data-a="filtro:${k}" aria-pressed="${filtro.k === k}">${n}</button>`).join('')}</div><div id="cat"></div>`,
+  haciendo: () => E.test ? (E.test.fin ? resultado() : pregunta()) : V.test()
+};
+const filtro = { t: '', k: '' }, llano = t => t.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '');
+function catalogo() {
+  const l = SENALES.filter(s => (!filtro.k || s[0][0] === filtro.k) && llano(s[0] + ' ' + s[1]).includes(llano(filtro.t.trim())));
+  $('#cat').innerHTML = l.length ? `<div class="cat">${l.map(s => `<button data-a="senal:${s[0]}">${dibSenal(s[0])}${esc(nombre(s))}</button>`).join('')}</div>` : '<p class="suave" style="margin-top:20px">No hay ninguna señal con ese nombre. Prueba con otra palabra, por ejemplo «curva».</p>';
+}
+
+// ---------- Test ----------
+function empieza(tipo) {
+  // Primero las que están en repaso, luego las no vistas y al final las ya sabidas.
+  const orden = l => mezcla(l).sort((a, b) => peso(a) - peso(b)), peso = id => E.q[id]?.[1] ? 0 : sabida(id) ? 2 : 1;
+  let l;
+  if (tipo === 'examen') {
+    // Dos de cada tema (26) y cuatro señales, para que caiga de todo.
+    l = [...TEMAS.flatMap(t => mezcla(ids[t.id]).slice(0, 2)), ...mezcla(ids.catalogo.filter(i => /-[PR]-/.test(i))).slice(0, 4)];
+  } else if (tipo === 'rapido') l = [...orden(ESCRITAS).slice(0, 8), ...orden(ids.catalogo).slice(0, 2)];
+  else if (tipo === 'fallos') l = mezcla(fallos()).slice(0, 15);
+  else l = orden(ids[tipo]).slice(0, 10);
+  if (!l.length) return aviso('Nada que repasar', '<p>Haz algún test y aquí aparecerán las preguntas que falles.</p>');
+  E.test = { tipo, i: 0, l: mezcla(l).map(id => ({ id, o: mezcla(opciones(BANCO[id]).map((t, k) => [t, k ? 0 : 1])), r: null })), hasta: tipo === 'examen' ? Date.now() + MINUTOS * 6e4 : 0 };
+  salva(); ir('haciendo');
+}
+const titulo = t => ({ examen: 'Examen', rapido: 'Test rápido', fallos: 'Repaso de fallos', catalogo: 'Test de señales' }[t] || tema(t).nombre);
+const reloj = () => { const s = Math.max(0, Math.ceil((E.test.hasta - Date.now()) / 1000)); return `${Math.floor(s / 60)}:${String(s % 60).padStart(2, '0')}`; };
+function pregunta() {
+  const T = E.test, x = T.l[T.i], q = BANCO[x.id], ex = T.tipo === 'examen', hecha = x.r !== null, ver = hecha && !ex, ok = hecha && x.o[x.r][1], ult = T.i === T.l.length - 1;
+  const hechas = T.l.filter(y => y.r !== null).length;
+  return `<div class="cab"><button data-a="salir" aria-label="Salir del test"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round"><path d="M4 4l16 16M20 4L4 20"/></svg></button><div class="barra" role="progressbar" aria-label="Preguntas contestadas" aria-valuemin="0" aria-valuemax="${T.l.length}" aria-valuenow="${hechas}"><i style="width:${hechas / T.l.length * 100}%"></i></div><span class="cuenta" id="reloj">${ex ? reloj() : `${T.i + 1}/${T.l.length}`}</span></div>
+  ${ex ? `<p class="suave">Pregunta ${T.i + 1} de ${T.l.length}</p>` : ''}
+  ${q.senal ? dibSenal(q.senal, 'grande', 'Señal de la pregunta') : ''}<h1 class="preg" tabindex="-1">${esc(q.p)}</h1>
+  ${x.o.map(([t, c], k) => `<button class="op ${ver ? (c ? 'bien' : k === x.r ? 'mal' : '') : k === x.r ? 'elegida' : ''}" data-a="resp:${k}" ${ver ? 'disabled' : ''} ${ex ? `aria-pressed="${k === x.r}"` : ''}><i>${'ABC'[k]}</i><span>${esc(t)}</span></button>`).join('')}
+  <div aria-live="polite">${ver ? `<div class="porque ${ok ? '' : 'no'}"><b>${ok ? '¡Correcto!' : `La buena es la ${'ABC'[x.o.findIndex(o => o[1])]}`}</b><p>${esc(q.por)}</p><small>${/desde 1\/10\/2026/.test(q.fuente) ? '<span class="nuevo">Norma nueva</span> ' : ''}${esc(q.fuente)}</small></div>` : ''}</div>
+  ${ex ? `<div class="numeros" aria-label="Ir a una pregunta">${T.l.map((y, k) => `<button data-a="num:${k}" class="${y.r !== null ? 'hecha' : ''}" ${k === T.i ? 'aria-current="true"' : ''} aria-label="Pregunta ${k + 1}${y.r !== null ? ', contestada' : ''}">${k + 1}</button>`).join('')}</div>` : ''}
+  </div><div class="pie">${ex ? `<button class="boton sec" data-a="num:${T.i - 1}" ${T.i ? '' : 'disabled'}>Anterior</button><button class="boton" data-a="${ult ? 'entregar' : `num:${T.i + 1}`}">${ult ? 'Entregar' : 'Siguiente'}</button>` : `<button class="boton" data-a="${ult ? 'acabar' : `num:${T.i + 1}`}" ${hecha ? '' : 'disabled'}>${ult ? 'Ver resultado' : 'Siguiente'}</button>`}`;
+}
+function acaba() {
+  const T = E.test;
+  if (!T || T.fin) return;
+  T.fin = true;
+  if (T.tipo === 'examen') { let f = 0; for (const x of T.l) { const ok = x.r !== null && !!x.o[x.r][1]; if (!ok) f++; apunta(x.id, ok); } E.ex.push(f); E.ex = E.ex.slice(-20); }
+  salva(); pinta();
+}
+function resultado() {
+  const T = E.test, mal = T.l.filter(x => x.r === null || !x.o[x.r][1]), f = mal.length, ex = T.tipo === 'examen', n = T.l.length, bien = ex ? f <= FALLOS_MAX : f <= n * .1;
+  const frase = ex ? (bien ? 'Aprobado' : 'Suspenso, por ahora') : f === 0 ? '¡Perfecto!' : bien ? '¡Muy bien!' : 'Vas aprendiendo';
+  const texto = ex ? (bien ? 'Con este resultado habrías pasado. Repítelo hasta que te salga siempre.' : `Se permiten ${FALLOS_MAX} fallos y has tenido ${f}. Mira abajo por qué y repásalos.`) : f ? 'Las falladas se guardan en «Repasar fallos».' : 'No has fallado ninguna.';
+  return `<div class="nota ${bien ? '' : ex ? 'no' : 'medio'}"><h1 tabindex="-1">${frase}</h1><strong>${n - f} de ${n}</strong><p>${texto}</p></div>
+  ${f ? '<button class="boton" data-a="test:fallos">Repasar fallos</button>' : ''}<button class="boton ${f ? 'sec' : ''}" data-a="test:${T.tipo}">${ex ? 'Hacer otro examen' : 'Hacer otro test'}</button><button class="boton sec" data-a="fin">Volver al inicio</button>
+  ${f ? `<h2>Lo que has fallado</h2>${mal.map(x => { const q = BANCO[x.id]; return `<div class="rep">${q.senal ? dibSenal(q.senal, '', 'Señal de la pregunta') : ''}<h3>${esc(q.p)}</h3><p class="x">${x.r === null ? 'Sin contestar' : 'Marcaste: ' + esc(x.o[x.r][0])}</p><p class="r">Correcta: ${esc(x.o.find(o => o[1])[0])}</p><p>${esc(q.por)}</p><small class="suave">${esc(q.fuente)}</small></div>`; }).join('')}` : ''}`;
+}
+
+// ---------- Navegación ----------
+const ruta = () => location.hash.slice(1) || 'inicio';
+const ir = r => { if (ruta() === r) pinta(); else location.hash = r; };
+function pinta(foco = true) {
+  let r = ruta(), id;
+  if (r.startsWith('tema-')) { id = r.slice(5); r = tema(id) ? 'tema' : 'temario'; }
+  if (!Object.hasOwn(V, r) || (r === 'haciendo' && !E.test)) r = 'inicio';
+  document.body.classList.toggle('haciendo', r === 'haciendo' && !E.test.fin);
+  const html = V[r](id);
+  // En un test, los botones van en un pie fijo fuera del contenido.
+  if (r === 'haciendo' && !E.test.fin) { const [a, b] = html.split('</div><div class="pie">'); cuerpo.innerHTML = a; pie.innerHTML = b; pie.hidden = false; } else { cuerpo.innerHTML = html; pie.hidden = true; pie.innerHTML = ''; }
+  if (r === 'senales') catalogo();
+  const act = { tema: 'temario', haciendo: 'test' }[r] || r;
+  for (const a of document.querySelectorAll('nav a')) a.getAttribute('href') === '#' + act ? a.setAttribute('aria-current', 'page') : a.removeAttribute('aria-current');
+  if (foco) { scrollTo(0, 0); $('h1', cuerpo)?.focus({ preventScroll: true }); }
+  if (r === 'tema') vigila(id);
+}
+const pie = document.createElement('div'); pie.className = 'pie'; pie.hidden = true; $('main').append(pie);
+// Un tema cuenta como leído al llegar al final o al hacer su test.
+let ojo;
+function vigila(id) { ojo?.disconnect(); ojo = new IntersectionObserver(e => { if (e.some(x => x.isIntersecting)) { E.leido[id] = 1; salva(); ojo.disconnect(); } }); ojo.observe($(`[data-a="test:${id}"]`, cuerpo)); }
+function aviso(t, html, botones = '<button class="boton" data-a="cerrar">Entendido</button>') { dlg.innerHTML = `${html.startsWith('<span') ? html.slice(0, html.indexOf('</span>') + 7) : ''}<h2 id="dlgt">${t}</h2>${html.startsWith('<span') ? html.slice(html.indexOf('</span>') + 7) : html}<div style="margin-top:18px">${botones}</div>`; if (!dlg.open) dlg.showModal(); }
+
+const A = {
+  ir, cerrar() {},
+  test(t) { if (tema(t)) E.leido[t] = 1; empieza(t); },
+  seguir() { ir('haciendo'); },
+  num(n) { E.test.i = Math.max(0, Math.min(E.test.l.length - 1, +n)); salva(); pinta(); },
+  resp(k) {
+    const T = E.test, x = T.l[T.i];
+    if (T.tipo === 'examen') { x.r = +k; salva(); pinta(false); $(`[data-a="resp:${k}"]`)?.focus({ preventScroll: true }); return; }
+    if (x.r !== null) return;
+    x.r = +k; apunta(x.id, !!x.o[x.r][1]); salva(); pinta(false);
+    $('.boton', pie).focus({ preventScroll: true });
+    const c = $('.porque').getBoundingClientRect(), falta = c.bottom - (innerHeight - pie.offsetHeight - 8);
+    if (falta > 0) scrollBy({ top: falta, behavior: matchMedia('(prefers-reduced-motion:reduce)').matches ? 'auto' : 'smooth' });
+  },
+  entregar() { const n = E.test.l.filter(x => x.r === null).length; n ? aviso('¿Entregar el examen?', `<p>Te ${n === 1 ? 'queda 1 pregunta' : `quedan ${n} preguntas`} sin contestar. Lo que dejes en blanco cuenta como fallo.</p>`, '<button class="boton" data-a="cerrar">Seguir contestando</button><button class="boton sec" data-a="acabar">Entregar así</button>') : acaba(); },
+  acabar: acaba,
+  salir() { aviso('¿Dejar el test?', `<p>${E.test.tipo === 'examen' ? 'Puedes volver luego, pero el reloj sigue corriendo.' : 'Se queda guardado para seguir luego.'}</p>`, '<button class="boton" data-a="cerrar">Seguir con el test</button><button class="boton sec" data-a="ir:inicio">Salir y guardar</button><button class="boton sec" data-a="tirar">Salir y descartarlo</button>'); },
+  tirar() { E.test = null; salva(); ir('inicio'); },
+  fin() { E.test = null; salva(); ir('inicio'); },
+  filtro(k) { filtro.k = k; for (const b of document.querySelectorAll('.filtros button')) b.setAttribute('aria-pressed', b.dataset.a === 'filtro:' + k); catalogo(); },
+  senal(c) { const s = SENALES[pos[c]]; aviso(esc(nombre(s)), `${dibSenal(c)}<p>${esc(s[2])}</p><p class="suave">Código ${s[0]}</p>`); },
+  borrar() { aviso('¿Empezar de cero?', '<p>Se borrarán tus aciertos, fallos y exámenes de este dispositivo.</p>', '<button class="boton" data-a="cerrar">No, dejarlo como está</button><button class="boton sec" data-a="borrado">Sí, borrar todo</button>'); },
+  borrado() { E = vacio(); salva(); pinta(); }
+};
+addEventListener('click', e => {
+  if (e.target === dlg) return dlg.close();
+  const b = e.target.closest('[data-a]'); if (!b || b.disabled) return;
+  const [a, ...v] = b.dataset.a.split(':');
+  if (dlg.open) dlg.close();
+  A[a](v.join(':'));
+});
+addEventListener('input', e => { if (e.target.id === 'bus') { filtro.t = e.target.value; catalogo(); } });
+addEventListener('hashchange', () => { if (dlg.open) dlg.close(); if (E.test?.fin && ruta() !== 'haciendo') { E.test = null; salva(); } pinta(); });
+setInterval(() => {
+  const T = E.test; if (!T?.hasta || T.fin) return;
+  if (Date.now() >= T.hasta) { if (dlg.open) dlg.close(); acaba(); if (ruta() !== 'haciendo') pinta(false); }
+  else if (ruta() === 'haciendo') { const r = $('#reloj'); if (r) r.textContent = reloj(); }
+}, 500);
+
+const arranca = previo => { if (previo && previo.q) E = previo; pinta(false); };
+window.claude?.hot?.snapshot?.(() => E);
+window.claude?.hot?.ready ? window.claude.hot.ready(arranca) : arranca();
+}
+</script>
+</body>
+</html>
